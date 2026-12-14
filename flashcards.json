@@ -1,0 +1,3502 @@
+[
+ {
+  "chapter": 1,
+  "front": "What does the National EMS Scope of Practice Model define?",
+  "back": "Four provider levels: EMR, EMT, AEMT and paramedic. It is a national guide only; each state licenses and sets its own scope.",
+  "domain": "ems_operations",
+  "id": 1
+ },
+ {
+  "chapter": 1,
+  "front": "Scope of practice versus standard of care?",
+  "back": "Scope is what the law allows a provider to do. Standard of care is how a reasonably prudent provider with the same training would act. Both apply.",
+  "domain": "ems_operations",
+  "id": 2
+ },
+ {
+  "chapter": 1,
+  "front": "When does implied consent apply?",
+  "back": "When the patient cannot decide, such as an unresponsive person with a life threat, and a reasonable person would want help. It does not override a capable refusal.",
+  "domain": "ems_operations",
+  "id": 3
+ },
+ {
+  "chapter": 1,
+  "front": "What four abilities make up decision-making capacity?",
+  "back": "Understanding the information, appreciating how it applies to oneself, reasoning about options and communicating a choice.",
+  "domain": "ems_operations",
+  "id": 4
+ },
+ {
+  "chapter": 1,
+  "front": "What must an informed refusal include?",
+  "back": "Explanation of the suspected problem, the recommended care, the risks of declining including death, alternatives, confirmed understanding, documentation and a witness when possible.",
+  "domain": "ems_operations",
+  "id": 5
+ },
+ {
+  "chapter": 1,
+  "front": "Who consents for a child in an emergency when no parent can be reached?",
+  "back": "Implied consent applies for a life or limb threat. Treat and transport while continuing to try to reach a parent or guardian.",
+  "domain": "ems_operations",
+  "id": 6
+ },
+ {
+  "chapter": 1,
+  "front": "What does HIPAA allow EMS to disclose without patient authorization?",
+  "back": "Information for treatment, payment and healthcare operations, plus disclosures required by law such as abuse or gunshot wound reports.",
+  "domain": "ems_operations",
+  "id": 7
+ },
+ {
+  "chapter": 1,
+  "front": "What standard triggers a mandatory report of suspected abuse?",
+  "back": "Reasonable suspicion, not proof. Good-faith reporters are usually given civil immunity under state law.",
+  "domain": "ems_operations",
+  "id": 8
+ },
+ {
+  "chapter": 1,
+  "front": "Name the four elements of negligence.",
+  "back": "Duty to act, breach of that duty, damages to the patient, and causation linking the breach to the harm.",
+  "domain": "ems_operations",
+  "id": 9
+ },
+ {
+  "chapter": 1,
+  "front": "What is abandonment in EMS?",
+  "back": "Ending patient care without transferring the patient to someone of equal or higher medical training.",
+  "domain": "ems_operations",
+  "id": 10
+ },
+ {
+  "chapter": 1,
+  "front": "What is a POLST form?",
+  "back": "A portable medical order, signed by a clinician, that states limits on interventions such as CPR, intubation and transport. It must be verified and followed.",
+  "domain": "ems_operations",
+  "id": 11
+ },
+ {
+  "chapter": 1,
+  "front": "Does a DNR order mean do not treat?",
+  "back": "No. The paramedic still treats pain, breathing difficulty and comfort unless the order says otherwise; it only withholds resuscitation.",
+  "domain": "ems_operations",
+  "id": 12
+ },
+ {
+  "chapter": 1,
+  "front": "What do Good Samaritan laws protect?",
+  "back": "Off-duty or voluntary rescuers who act in good faith without gross negligence and without expecting payment. They usually do not cover on-duty duty to act.",
+  "domain": "ems_operations",
+  "id": 13
+ },
+ {
+  "chapter": 1,
+  "front": "Name the four principles of healthcare ethics.",
+  "back": "Autonomy, beneficence, nonmaleficence and justice.",
+  "domain": "ems_operations",
+  "id": 14
+ },
+ {
+  "chapter": 1,
+  "front": "What does EMTALA require?",
+  "back": "Hospitals with emergency departments must screen and stabilize anyone who arrives, regardless of ability to pay.",
+  "domain": "ems_operations",
+  "id": 15
+ },
+ {
+  "chapter": 1,
+  "front": "What is the best way to interpret for a patient with limited English?",
+  "back": "A professional interpreter by phone or video, not a relative or child, who may omit or alter information.",
+  "domain": "ems_operations",
+  "id": 16
+ },
+ {
+  "chapter": 1,
+  "front": "What is community paramedicine?",
+  "back": "Paramedics working in home visits, follow-up after discharge, chronic disease support and alternative destinations or treat-in-place programs, under medical direction.",
+  "domain": "ems_operations",
+  "id": 17
+ },
+ {
+  "chapter": 2,
+  "front": "Name the main purposes of the patient care report.",
+  "back": "Continuing care, legal record, billing, quality improvement, research and public health data, and protection of the crew.",
+  "domain": "ems_operations",
+  "id": 18
+ },
+ {
+  "chapter": 2,
+  "front": "How is an error on a paper PCR corrected?",
+  "back": "One line through it, the correct entry beside it, initials and date, with the original left legible. Never erase or white out.",
+  "domain": "ems_operations",
+  "id": 19
+ },
+ {
+  "chapter": 2,
+  "front": "How is information added after the report is signed?",
+  "back": "Add a late entry or addendum marked with the current date, time and author. Never backdate or alter the original.",
+  "domain": "ems_operations",
+  "id": 20
+ },
+ {
+  "chapter": 2,
+  "front": "What do SOAP and CHART stand for?",
+  "back": "SOAP is Subjective, Objective, Assessment, Plan. CHART is Chief complaint, History, Assessment, Rx (treatment), Transport.",
+  "domain": "ems_operations",
+  "id": 21
+ },
+ {
+  "chapter": 2,
+  "front": "What is a pertinent negative?",
+  "back": "An absent finding that matters to the differential, such as no calf pain or recent travel in a patient with pleuritic chest pain.",
+  "domain": "ems_operations",
+  "id": 22
+ },
+ {
+  "chapter": 2,
+  "front": "Why avoid writing 'patient was drunk'?",
+  "back": "It is a conclusion. Document observations such as alcohol odor, slurred speech and inability to walk unassisted.",
+  "domain": "ems_operations",
+  "id": 23
+ },
+ {
+  "chapter": 2,
+  "front": "What is the difference between online and offline medical direction?",
+  "back": "Online is a physician's orders during the call. Offline covers protocols, training, credentialing and case review before the call.",
+  "domain": "ems_operations",
+  "id": 24
+ },
+ {
+  "chapter": 2,
+  "front": "What is a standing order?",
+  "back": "A protocol-authorized treatment a paramedic may perform without calling for orders when the patient meets set criteria.",
+  "domain": "ems_operations",
+  "id": 25
+ },
+ {
+  "chapter": 2,
+  "front": "How should a verbal order be handled?",
+  "back": "Repeat it back with drug, dose, route and reason, document the physician's name and time, and question any order that seems unsafe.",
+  "domain": "ems_operations",
+  "id": 26
+ },
+ {
+  "chapter": 2,
+  "front": "What is the difference between QA and CQI?",
+  "back": "QA looks back to find mistakes. CQI uses data to improve the whole system and prevent harm before it occurs.",
+  "domain": "ems_operations",
+  "id": 27
+ },
+ {
+  "chapter": 2,
+  "front": "Give an example of a STEMI quality indicator.",
+  "back": "The percentage of suspected STEMI patients who receive a 12-lead ECG within 10 minutes of patient contact.",
+  "domain": "ems_operations",
+  "id": 28
+ },
+ {
+  "chapter": 2,
+  "front": "What does just culture mean?",
+  "back": "Honest errors lead to coaching and system fixes, at-risk behavior to coaching about the shortcut, and reckless behavior to accountability.",
+  "domain": "ems_operations",
+  "id": 29
+ },
+ {
+  "chapter": 2,
+  "front": "Why use plain language on the radio?",
+  "back": "Ten-codes differ between agencies and can be misunderstood in multi-agency responses. NIMS promotes plain language.",
+  "domain": "ems_operations",
+  "id": 30
+ },
+ {
+  "chapter": 2,
+  "front": "How far from the mouth should the radio microphone be held?",
+  "back": "About 2 to 3 inches, after listening to confirm the channel is clear.",
+  "domain": "ems_operations",
+  "id": 31
+ },
+ {
+  "chapter": 2,
+  "front": "What should a radio report to the hospital contain?",
+  "back": "Unit, ETA, age and sex, chief complaint, brief history, vital signs and mental status, treatment and response, and any alert. About 30 to 60 seconds.",
+  "domain": "ems_operations",
+  "id": 32
+ },
+ {
+  "chapter": 2,
+  "front": "What does MIST stand for in a handoff?",
+  "back": "Mechanism or medical complaint, Injuries or illness found, Signs including vital signs, and Treatment given.",
+  "domain": "ems_operations",
+  "id": 33
+ },
+ {
+  "chapter": 2,
+  "front": "What does SBAR stand for?",
+  "back": "Situation, Background, Assessment and Recommendation.",
+  "domain": "ems_operations",
+  "id": 34
+ },
+ {
+  "chapter": 3,
+  "front": "What are the elements of scene size-up?",
+  "back": "PPE and body substance isolation, scene safety, mechanism of injury or nature of illness, number of patients, need for additional resources and spinal precautions.",
+  "domain": "ems_operations",
+  "id": 35
+ },
+ {
+  "chapter": 3,
+  "front": "How should an ambulance be parked at a hazardous scene?",
+  "back": "Upwind and uphill, with a clear exit path, and at a crash in a fend-off position that shields the crew from traffic.",
+  "domain": "ems_operations",
+  "id": 36
+ },
+ {
+  "chapter": 3,
+  "front": "What does 'if in doubt, back out' mean?",
+  "back": "If a scene feels unsafe, withdraw to a safe location and wait for law enforcement or specialized resources.",
+  "domain": "ems_operations",
+  "id": 37
+ },
+ {
+  "chapter": 3,
+  "front": "Concealment versus cover?",
+  "back": "Concealment hides you from view but does not stop bullets. Cover is solid material, such as an engine block, that does.",
+  "domain": "ems_operations",
+  "id": 38
+ },
+ {
+  "chapter": 3,
+  "front": "In tactical care, what comes first in the indirect threat zone?",
+  "back": "Control of life-threatening hemorrhage with tourniquets or hemostatic dressings, then airway and other problems.",
+  "domain": "ems_operations",
+  "id": 39
+ },
+ {
+  "chapter": 3,
+  "front": "What do the four colors on an NFPA 704 diamond show?",
+  "back": "Blue is health, red is flammability, yellow is instability or reactivity, and white is special hazards. Ratings run from 0 to 4.",
+  "domain": "ems_operations",
+  "id": 40
+ },
+ {
+  "chapter": 3,
+  "front": "What does a four-digit number on a placard identify?",
+  "back": "The specific hazardous material by UN or NA number, which is looked up in the Emergency Response Guidebook.",
+  "domain": "ems_operations",
+  "id": 41
+ },
+ {
+  "chapter": 3,
+  "front": "Which ERG pages list materials by number and by name?",
+  "back": "Yellow-bordered pages list by UN number and blue-bordered pages by name; both give a guide number for the orange pages.",
+  "domain": "ems_operations",
+  "id": 42
+ },
+ {
+  "chapter": 3,
+  "front": "Which direction should responders approach a hazmat scene from?",
+  "back": "Upwind, uphill and upstream, observing from a distance with binoculars.",
+  "domain": "ems_operations",
+  "id": 43
+ },
+ {
+  "chapter": 3,
+  "front": "Define hot, warm and cold zones.",
+  "back": "Hot is the contaminated area for trained hazmat personnel. Warm is the decontamination corridor. Cold is the clean area for command, treatment and transport.",
+  "domain": "ems_operations",
+  "id": 44
+ },
+ {
+  "chapter": 3,
+  "front": "What are the four levels of hazmat PPE?",
+  "back": "Level A is the highest skin and respiratory protection; B is highest respiratory with less skin protection; C uses an air-purifying respirator; D is a work uniform.",
+  "domain": "ems_operations",
+  "id": 45
+ },
+ {
+  "chapter": 3,
+  "front": "What does gross decontamination involve?",
+  "back": "Removing clothing, which eliminates much of the contaminant, followed by a water rinse.",
+  "domain": "ems_operations",
+  "id": 46
+ },
+ {
+  "chapter": 3,
+  "front": "What are the three principles for radiation exposure?",
+  "back": "Time, distance and shielding: spend less time, stay farther away and use solid barriers.",
+  "domain": "ems_operations",
+  "id": 47
+ },
+ {
+  "chapter": 3,
+  "front": "What is the order of water rescue?",
+  "back": "Reach, throw, row, go. Enter the water only if trained and equipped.",
+  "domain": "ems_operations",
+  "id": 48
+ },
+ {
+  "chapter": 3,
+  "front": "What is crush syndrome and how is it prepared for?",
+  "back": "Release of potassium and myoglobin after prolonged limb compression, causing arrhythmia and kidney injury. Start fluids, monitor and be ready to treat hyperkalemia before release.",
+  "domain": "ems_operations",
+  "id": 49
+ },
+ {
+  "chapter": 3,
+  "front": "Why can a pulse oximeter mislead in carbon monoxide poisoning?",
+  "back": "It cannot tell carbon monoxide bound to hemoglobin from oxygen, so the reading may look falsely normal.",
+  "domain": "ems_operations",
+  "id": 50
+ },
+ {
+  "chapter": 3,
+  "front": "What is freelancing at an incident?",
+  "back": "A responder acting without direction, ignoring staging and the command structure, which creates danger and confusion.",
+  "domain": "ems_operations",
+  "id": 51
+ },
+ {
+  "chapter": 4,
+  "front": "What are the phases of an ambulance call?",
+  "back": "Preparation, dispatch, en route, arrival at scene, transfer to ambulance, transport, transfer of care at hospital and post-run.",
+  "domain": "ems_operations",
+  "id": 52
+ },
+ {
+  "chapter": 4,
+  "front": "What does due regard mean?",
+  "back": "Emergency vehicle privileges require driving with consideration for the safety of all others on the road.",
+  "domain": "ems_operations",
+  "id": 53
+ },
+ {
+  "chapter": 4,
+  "front": "Describe Type I, II and III ambulances.",
+  "back": "Type I is a truck chassis with a modular box, Type II is a van with the patient compartment in the van body, Type III is a cutaway van chassis with a modular box.",
+  "domain": "ems_operations",
+  "id": 54
+ },
+ {
+  "chapter": 4,
+  "front": "What is critical care transport?",
+  "back": "Specialty transport of patients needing intensive care, such as ventilators or multiple infusions, by specially trained paramedics, nurses or respiratory therapists.",
+  "domain": "ems_operations",
+  "id": 55
+ },
+ {
+  "chapter": 4,
+  "front": "What should the crew do at an interfacility pickup?",
+  "back": "Do a full reassessment, review infusions and records, check devices and get a verbal report from the sending nurse.",
+  "domain": "ems_operations",
+  "id": 56
+ },
+ {
+  "chapter": 4,
+  "front": "When is air medical transport justified?",
+  "back": "For time-critical patients when flight is faster than ground, or access is hard, or ground resources are overwhelmed. Not for stable nearby patients.",
+  "domain": "ems_operations",
+  "id": 57
+ },
+ {
+  "chapter": 4,
+  "front": "What size is a standard daytime landing zone?",
+  "back": "About 100 feet by 100 feet, flat and clear of wires, vehicles and debris. Never use flares.",
+  "domain": "ems_operations",
+  "id": 58
+ },
+ {
+  "chapter": 4,
+  "front": "How should a helicopter be approached?",
+  "back": "Only after the crew signals; from the front on level ground or the downhill side on a slope, crouched, never near the tail rotor.",
+  "domain": "ems_operations",
+  "id": 59
+ },
+ {
+  "chapter": 4,
+  "front": "Which gas law makes trapped air expand in flight?",
+  "back": "Boyle's law: gas volume rises as pressure falls with altitude, enlarging a pneumothorax, tube cuffs and air splints.",
+  "domain": "ems_operations",
+  "id": 60
+ },
+ {
+  "chapter": 4,
+  "front": "List the START triage decisions in order.",
+  "back": "Walking is minor. Then breathing: apneic after airway opening is expectant, rate above 30 is immediate. Then perfusion (absent radial pulse or refill over 2 seconds), then following commands.",
+  "domain": "ems_operations",
+  "id": 61
+ },
+ {
+  "chapter": 4,
+  "front": "What does JumpSTART change for children?",
+  "back": "Respiratory rate below 15 or above 45 is immediate, and apneic children with a pulse get 5 rescue breaths. Unresponsive or inappropriate response to pain is immediate.",
+  "domain": "ems_operations",
+  "id": 62
+ },
+ {
+  "chapter": 4,
+  "front": "What is the SALT triage sequence?",
+  "back": "Sort, Assess, Lifesaving interventions, Treatment and/or Transport, assigning dead, immediate, delayed, minimal or expectant.",
+  "domain": "ems_operations",
+  "id": 63
+ },
+ {
+  "chapter": 4,
+  "front": "Name the triage color categories.",
+  "back": "Red immediate, yellow delayed, green minor, black deceased, and gray or black expectant.",
+  "domain": "ems_operations",
+  "id": 64
+ },
+ {
+  "chapter": 4,
+  "front": "Recommended ICS span of control?",
+  "back": "About 3 to 7 people per supervisor, with 5 considered optimal.",
+  "domain": "ems_operations",
+  "id": 65
+ },
+ {
+  "chapter": 4,
+  "front": "Who are the ICS command staff?",
+  "back": "The public information officer, safety officer and liaison officer, supporting the incident commander.",
+  "domain": "ems_operations",
+  "id": 66
+ },
+ {
+  "chapter": 4,
+  "front": "What are the four ICS general staff sections?",
+  "back": "Operations, Planning, Logistics, and Finance and Administration.",
+  "domain": "ems_operations",
+  "id": 67
+ },
+ {
+  "chapter": 4,
+  "front": "Which EMS roles sit under the medical branch?",
+  "back": "Triage unit leader, treatment unit leader, transportation unit leader, staging manager and medical communications coordinator.",
+  "domain": "ems_operations",
+  "id": 68
+ },
+ {
+  "chapter": 5,
+  "front": "What does XABCDE stand for?",
+  "back": "eXsanguinating hemorrhage, Airway, Breathing, Circulation, Disability and Exposure.",
+  "domain": "clinical_judgment",
+  "id": 69
+ },
+ {
+  "chapter": 5,
+  "front": "What does MARCH stand for?",
+  "back": "Massive hemorrhage, Airway, Respiration, Circulation, and Hypothermia or head injury.",
+  "domain": "clinical_judgment",
+  "id": 70
+ },
+ {
+  "chapter": 5,
+  "front": "What does stridor indicate?",
+  "back": "A high-pitched inspiratory sound from narrowing at the larynx or upper airway.",
+  "domain": "clinical_judgment",
+  "id": 71
+ },
+ {
+  "chapter": 5,
+  "front": "Normal adult respiratory rate and SpO2 target?",
+  "back": "12 to 20 breaths per minute, with an oxygen saturation target of 94 percent or higher.",
+  "domain": "clinical_judgment",
+  "id": 72
+ },
+ {
+  "chapter": 5,
+  "front": "Normal ETCO2 range?",
+  "back": "About 35 to 45 mmHg.",
+  "domain": "clinical_judgment",
+  "id": 73
+ },
+ {
+  "chapter": 5,
+  "front": "Signs of respiratory failure in a child?",
+  "back": "Slow or irregular breathing, weak effort, drowsiness, cyanosis, silent chest and exhaustion after fighting to breathe.",
+  "domain": "clinical_judgment",
+  "id": 74
+ },
+ {
+  "chapter": 5,
+  "front": "Four types of shock?",
+  "back": "Hypovolemic, cardiogenic, obstructive and distributive (septic, anaphylactic, neurogenic).",
+  "domain": "clinical_judgment",
+  "id": 75
+ },
+ {
+  "chapter": 5,
+  "front": "What is the shock index?",
+  "back": "Heart rate divided by systolic blood pressure. About 0.5 to 0.7 is normal; 0.9 or more suggests shock.",
+  "domain": "clinical_judgment",
+  "id": 76
+ },
+ {
+  "chapter": 5,
+  "front": "Pediatric hypotension limit for ages 1 to 10?",
+  "back": "Systolic below 70 plus twice the age in years.",
+  "domain": "clinical_judgment",
+  "id": 77
+ },
+ {
+  "chapter": 5,
+  "front": "Normal capillary refill time in children?",
+  "back": "Under 2 seconds.",
+  "domain": "clinical_judgment",
+  "id": 78
+ },
+ {
+  "chapter": 5,
+  "front": "Glasgow Coma Scale components and range?",
+  "back": "Eye 1 to 4, verbal 1 to 5, motor 1 to 6, for a total of 3 to 15.",
+  "domain": "clinical_judgment",
+  "id": 79
+ },
+ {
+  "chapter": 5,
+  "front": "GCS motor responses 6 down to 1?",
+  "back": "Obeys commands 6, localizes 5, withdraws 4, abnormal flexion 3, abnormal extension 2, none 1.",
+  "domain": "clinical_judgment",
+  "id": 80
+ },
+ {
+  "chapter": 5,
+  "front": "What does AVPU stand for?",
+  "back": "Alert, responds to Verbal, responds to Painful stimuli, Unresponsive.",
+  "domain": "clinical_judgment",
+  "id": 81
+ },
+ {
+  "chapter": 5,
+  "front": "Cincinnati Prehospital Stroke Scale items?",
+  "back": "Facial droop, arm drift and abnormal speech.",
+  "domain": "clinical_judgment",
+  "id": 82
+ },
+ {
+  "chapter": 5,
+  "front": "What does BE-FAST add to the stroke screen?",
+  "back": "Balance and Eyes, in addition to Face, Arm, Speech and Time.",
+  "domain": "clinical_judgment",
+  "id": 83
+ },
+ {
+  "chapter": 5,
+  "front": "How is last known well defined?",
+  "back": "The last time the patient was known to be free of stroke symptoms, such as bedtime if symptoms were found on waking.",
+  "domain": "clinical_judgment",
+  "id": 84
+ },
+ {
+  "chapter": 5,
+  "front": "Components of the Pediatric Assessment Triangle?",
+  "back": "Appearance, work of breathing and circulation to skin.",
+  "domain": "clinical_judgment",
+  "id": 85
+ },
+ {
+  "chapter": 6,
+  "front": "What do the letters in SAMPLE stand for?",
+  "back": "Signs and symptoms, Allergies, Medications, Pertinent past history, Last oral intake, Events leading up to the problem.",
+  "domain": "clinical_judgment",
+  "id": 86
+ },
+ {
+  "chapter": 6,
+  "front": "What do the letters in OPQRST stand for?",
+  "back": "Onset, Provocation or palliation, Quality, Region and radiation, Severity, Time.",
+  "domain": "clinical_judgment",
+  "id": 87
+ },
+ {
+  "chapter": 6,
+  "front": "What is the normal adult heart rate and respiratory rate?",
+  "back": "Heart rate 60 to 100 per minute and respiratory rate 12 to 20 per minute.",
+  "domain": "clinical_judgment",
+  "id": 88
+ },
+ {
+  "chapter": 6,
+  "front": "How is mean arterial pressure calculated, and what is the minimum goal?",
+  "back": "Diastolic plus one third of the pulse pressure. A MAP of at least 65 mmHg is needed to perfuse the brain and kidneys.",
+  "domain": "clinical_judgment",
+  "id": 89
+ },
+ {
+  "chapter": 6,
+  "front": "What is the minimum acceptable systolic pressure for a child aged 1 to 10?",
+  "back": "70 plus twice the age in years. A 6-year-old needs at least 82 mmHg.",
+  "domain": "clinical_judgment",
+  "id": 90
+ },
+ {
+  "chapter": 6,
+  "front": "What makes orthostatic vital signs positive?",
+  "back": "Systolic fall of 20 mmHg or more, diastolic fall of 10 or more, pulse rise of 20 or more, or symptoms on standing.",
+  "domain": "clinical_judgment",
+  "id": 91
+ },
+ {
+  "chapter": 6,
+  "front": "When should orthostatic vitals not be done?",
+  "back": "In a hypotensive or unstable patient, with suspected spine injury or with chest pain suggesting an acute coronary event.",
+  "domain": "clinical_judgment",
+  "id": 92
+ },
+ {
+  "chapter": 6,
+  "front": "What is the shock index and what value is concerning?",
+  "back": "Heart rate divided by systolic pressure. Above 0.9 is concerning and above 1.0 suggests significant hypoperfusion.",
+  "domain": "clinical_judgment",
+  "id": 93
+ },
+ {
+  "chapter": 6,
+  "front": "Why can pulse oximetry mislead in carbon monoxide poisoning?",
+  "back": "Carboxyhemoglobin is read as oxyhemoglobin, so the saturation looks falsely normal while tissues are starved of oxygen.",
+  "domain": "clinical_judgment",
+  "id": 94
+ },
+ {
+  "chapter": 6,
+  "front": "What is the normal end-tidal CO2 range?",
+  "back": "35 to 45 mmHg.",
+  "domain": "clinical_judgment",
+  "id": 95
+ },
+ {
+  "chapter": 6,
+  "front": "What does a shark fin capnography waveform indicate?",
+  "back": "Bronchospasm, as in asthma or COPD, from uneven air emptying through narrowed airways.",
+  "domain": "clinical_judgment",
+  "id": 96
+ },
+ {
+  "chapter": 6,
+  "front": "What does a sudden rise in ETCO2 during CPR suggest?",
+  "back": "Return of spontaneous circulation, often before a pulse can be felt.",
+  "domain": "clinical_judgment",
+  "id": 97
+ },
+ {
+  "chapter": 6,
+  "front": "What ETCO2 after 20 minutes of CPR signals a very poor prognosis?",
+  "back": "A value that stays below 10 mmHg.",
+  "domain": "clinical_judgment",
+  "id": 98
+ },
+ {
+  "chapter": 6,
+  "front": "Which patients need a blood glucose check?",
+  "back": "Any patient with altered mental status, seizure, stroke symptoms, syncope, unexplained weakness or known diabetes.",
+  "domain": "clinical_judgment",
+  "id": 99
+ },
+ {
+  "chapter": 6,
+  "front": "Where is V4 placed for a 12-lead ECG?",
+  "back": "Fifth intercostal space at the midclavicular line.",
+  "domain": "clinical_judgment",
+  "id": 100
+ },
+ {
+  "chapter": 6,
+  "front": "What is the field goal for obtaining a 12-lead in a chest pain patient?",
+  "back": "Within 10 minutes of first medical contact.",
+  "domain": "clinical_judgment",
+  "id": 101
+ },
+ {
+  "chapter": 6,
+  "front": "How often should vital signs be rechecked in unstable and stable patients?",
+  "back": "At least every 5 minutes if unstable and at least every 15 minutes if stable.",
+  "domain": "clinical_judgment",
+  "id": 102
+ },
+ {
+  "chapter": 7,
+  "front": "What two ideas rank a differential diagnosis?",
+  "back": "How likely each cause is and how dangerous it is if missed, so can't-miss causes are always excluded.",
+  "domain": "clinical_judgment",
+  "id": 103
+ },
+ {
+  "chapter": 7,
+  "front": "What is anchoring?",
+  "back": "Locking onto the first piece of information and failing to adjust when later findings disagree.",
+  "domain": "clinical_judgment",
+  "id": 104
+ },
+ {
+  "chapter": 7,
+  "front": "What is premature closure?",
+  "back": "Stopping the search for other problems once a satisfying answer is found.",
+  "domain": "clinical_judgment",
+  "id": 105
+ },
+ {
+  "chapter": 7,
+  "front": "What is confirmation bias?",
+  "back": "Seeking and overweighting data that supports the current theory while ignoring contradicting data.",
+  "domain": "clinical_judgment",
+  "id": 106
+ },
+ {
+  "chapter": 7,
+  "front": "What is the best cure for a presumed asthma patient who does not improve with bronchodilators?",
+  "back": "Reconsider the impression, looking for heart failure, pulmonary embolism, pneumothorax or a foreign body.",
+  "domain": "clinical_judgment",
+  "id": 107
+ },
+ {
+  "chapter": 7,
+  "front": "What is the target scene time for a major trauma patient?",
+  "back": "10 minutes or less, often called the platinum 10 minutes.",
+  "domain": "clinical_judgment",
+  "id": 108
+ },
+ {
+  "chapter": 7,
+  "front": "Name a condition best treated stay-and-play.",
+  "back": "Hypoglycemia, a shockable cardiac arrest, opioid overdose or an asthma attack that responds to nebulized treatment.",
+  "domain": "clinical_judgment",
+  "id": 109
+ },
+ {
+  "chapter": 7,
+  "front": "What is the STEMI first-medical-contact-to-device goal at a PCI center?",
+  "back": "90 minutes or less.",
+  "domain": "clinical_judgment",
+  "id": 110
+ },
+ {
+  "chapter": 7,
+  "front": "When is fibrinolysis considered for STEMI?",
+  "back": "When transfer to a PCI center would exceed 120 minutes from first medical contact; give within 30 minutes of arrival.",
+  "domain": "clinical_judgment",
+  "id": 111
+ },
+ {
+  "chapter": 7,
+  "front": "What thrombolysis window applies to ischemic stroke from last known well?",
+  "back": "Generally up to 4.5 hours; thrombectomy can be offered up to 24 hours in selected patients.",
+  "domain": "clinical_judgment",
+  "id": 112
+ },
+ {
+  "chapter": 7,
+  "front": "Name the physiologic field triage criteria for a trauma center in an adult.",
+  "back": "Unable to follow commands (motor GCS below 6), systolic pressure below 90 (or heart rate above systolic), respiratory rate below 10 or above 29 or ventilatory support, or room-air saturation below 90 percent.",
+  "domain": "clinical_judgment",
+  "id": 113
+ },
+ {
+  "chapter": 7,
+  "front": "What are the qSOFA elements?",
+  "back": "Respiratory rate of 22 or more, altered mentation and systolic pressure of 100 mmHg or lower.",
+  "domain": "clinical_judgment",
+  "id": 114
+ },
+ {
+  "chapter": 7,
+  "front": "What is closed-loop communication?",
+  "back": "The order is stated, repeated back and confirmed as complete.",
+  "domain": "clinical_judgment",
+  "id": 115
+ },
+ {
+  "chapter": 7,
+  "front": "What are the elements of decision-making capacity?",
+  "back": "Understanding the situation, appreciating consequences, reasoning about options and communicating a choice.",
+  "domain": "clinical_judgment",
+  "id": 116
+ },
+ {
+  "chapter": 7,
+  "front": "What consent applies to an unconscious patient with a life threat?",
+  "back": "Implied consent.",
+  "domain": "clinical_judgment",
+  "id": 117
+ },
+ {
+  "chapter": 7,
+  "front": "What should be documented when a competent patient refuses care?",
+  "back": "Capacity assessment, risks explained, understanding confirmed, medical direction contact and the refusal.",
+  "domain": "clinical_judgment",
+  "id": 118
+ },
+ {
+  "chapter": 7,
+  "front": "What is the diagnostic time-out?",
+  "back": "A brief review before leaving the scene of the impression, vitals, treatments, allergies and destination to catch missed items.",
+  "domain": "clinical_judgment",
+  "id": 119
+ },
+ {
+  "chapter": 8,
+  "front": "What is the most common cause of airway obstruction in an unresponsive patient?",
+  "back": "The tongue falling back against the posterior pharynx.",
+  "domain": "airway_respiration_ventilation",
+  "id": 120
+ },
+ {
+  "chapter": 8,
+  "front": "Where is the cricothyroid membrane?",
+  "back": "Between the thyroid and cricoid cartilages, about a finger-width below the thyroid prominence.",
+  "domain": "airway_respiration_ventilation",
+  "id": 121
+ },
+ {
+  "chapter": 8,
+  "front": "Why does an aspirated object or a deep tube tend to enter the right mainstem bronchus?",
+  "back": "It is shorter, wider and more vertical than the left.",
+  "domain": "airway_respiration_ventilation",
+  "id": 122
+ },
+ {
+  "chapter": 8,
+  "front": "Which nerve supplies the diaphragm?",
+  "back": "The phrenic nerve, from the third, fourth and fifth cervical roots.",
+  "domain": "airway_respiration_ventilation",
+  "id": 123
+ },
+ {
+  "chapter": 8,
+  "front": "What is the narrowest part of the pediatric airway?",
+  "back": "The cricoid ring, below the vocal cords.",
+  "domain": "airway_respiration_ventilation",
+  "id": 124
+ },
+ {
+  "chapter": 8,
+  "front": "How does airway resistance change with radius?",
+  "back": "It varies with the fourth power of the radius, so halving the radius raises resistance sixteen-fold.",
+  "domain": "airway_respiration_ventilation",
+  "id": 125
+ },
+ {
+  "chapter": 8,
+  "front": "How is minute ventilation calculated?",
+  "back": "Tidal volume multiplied by respiratory rate, for example 500 mL times 12 equals 6,000 mL.",
+  "domain": "airway_respiration_ventilation",
+  "id": 126
+ },
+ {
+  "chapter": 8,
+  "front": "How is alveolar ventilation calculated?",
+  "back": "Tidal volume minus dead space, multiplied by rate. With 150 mL dead space: 350 times 12 equals 4,200 mL per minute.",
+  "domain": "airway_respiration_ventilation",
+  "id": 127
+ },
+ {
+  "chapter": 8,
+  "front": "What is the normal arterial pH range?",
+  "back": "7.35 to 7.45.",
+  "domain": "airway_respiration_ventilation",
+  "id": 128
+ },
+ {
+  "chapter": 8,
+  "front": "What shifts the oxyhemoglobin curve to the right?",
+  "back": "Acidosis, high carbon dioxide, fever and increased 2,3-DPG, so hemoglobin releases oxygen more easily.",
+  "domain": "airway_respiration_ventilation",
+  "id": 129
+ },
+ {
+  "chapter": 8,
+  "front": "What shifts the oxyhemoglobin curve to the left?",
+  "back": "Alkalosis, low carbon dioxide, hypothermia and carbon monoxide, so hemoglobin holds oxygen more tightly.",
+  "domain": "airway_respiration_ventilation",
+  "id": 130
+ },
+ {
+  "chapter": 8,
+  "front": "What is the oxygen carrying capacity of hemoglobin?",
+  "back": "About 1.34 mL of oxygen per gram when fully saturated.",
+  "domain": "airway_respiration_ventilation",
+  "id": 131
+ },
+ {
+  "chapter": 8,
+  "front": "What is a pulmonary shunt?",
+  "back": "Blood perfusing alveoli that are not ventilated, as in pulmonary edema or pneumonia; it responds poorly to oxygen alone.",
+  "domain": "airway_respiration_ventilation",
+  "id": 132
+ },
+ {
+  "chapter": 8,
+  "front": "What is dead space ventilation?",
+  "back": "Ventilated alveoli that are not perfused, as in pulmonary embolism.",
+  "domain": "airway_respiration_ventilation",
+  "id": 133
+ },
+ {
+  "chapter": 8,
+  "front": "What oxygen target is used for patients at risk of CO2 retention?",
+  "back": "A saturation of 88 to 92 percent, titrated, never withheld.",
+  "domain": "airway_respiration_ventilation",
+  "id": 134
+ },
+ {
+  "chapter": 8,
+  "front": "What FiO2 range does a non-rebreather deliver and at what flow?",
+  "back": "Up to about 90 percent at 10 to 15 liters per minute with the reservoir inflated.",
+  "domain": "airway_respiration_ventilation",
+  "id": 135
+ },
+ {
+  "chapter": 8,
+  "front": "How is oxygen cylinder duration calculated?",
+  "back": "Gauge psi minus 200 safe residual, times the cylinder constant, divided by flow. D 0.16, E 0.28, M 1.56.",
+  "domain": "airway_respiration_ventilation",
+  "id": 136
+ },
+ {
+  "chapter": 9,
+  "front": "How is an oropharyngeal airway sized?",
+  "back": "From the corner of the mouth to the earlobe or angle of the jaw; use only without a gag reflex.",
+  "domain": "airway_respiration_ventilation",
+  "id": 137
+ },
+ {
+  "chapter": 9,
+  "front": "How is a nasopharyngeal airway sized?",
+  "back": "From the tip of the nose to the earlobe, lubricated and inserted with the bevel toward the septum.",
+  "domain": "airway_respiration_ventilation",
+  "id": 138
+ },
+ {
+  "chapter": 9,
+  "front": "How long should each suction attempt last in an adult, child and infant?",
+  "back": "About 15 seconds, 10 seconds and 5 seconds.",
+  "domain": "airway_respiration_ventilation",
+  "id": 139
+ },
+ {
+  "chapter": 9,
+  "front": "What is the adult ventilation rate with a pulse using a bag-valve mask?",
+  "back": "One breath every 6 seconds, about 10 per minute.",
+  "domain": "airway_respiration_ventilation",
+  "id": 140
+ },
+ {
+  "chapter": 9,
+  "front": "What is the pediatric ventilation rate with a pulse?",
+  "back": "One breath every 2 to 3 seconds, about 20 to 30 per minute.",
+  "domain": "airway_respiration_ventilation",
+  "id": 141
+ },
+ {
+  "chapter": 9,
+  "front": "What does MOANS predict?",
+  "back": "Difficult bag-valve-mask ventilation: Mask seal, Obesity, Age over 55, No teeth, Stiff lungs.",
+  "domain": "airway_respiration_ventilation",
+  "id": 142
+ },
+ {
+  "chapter": 9,
+  "front": "What does LEMON predict?",
+  "back": "Difficult laryngoscopy: Look, Evaluate 3-3-2, Mallampati, Obstruction, Neck mobility.",
+  "domain": "airway_respiration_ventilation",
+  "id": 143
+ },
+ {
+  "chapter": 9,
+  "front": "What is the gold standard for confirming endotracheal tube placement?",
+  "back": "Continuous waveform capnography.",
+  "domain": "airway_respiration_ventilation",
+  "id": 144
+ },
+ {
+  "chapter": 9,
+  "front": "What is the maximum time for one intubation attempt?",
+  "back": "About 30 seconds, stopping sooner if saturation falls below 90 percent.",
+  "domain": "airway_respiration_ventilation",
+  "id": 145
+ },
+ {
+  "chapter": 9,
+  "front": "What does DOPE stand for after intubation deterioration?",
+  "back": "Displacement, Obstruction, Pneumothorax, Equipment failure.",
+  "domain": "airway_respiration_ventilation",
+  "id": 146
+ },
+ {
+  "chapter": 9,
+  "front": "What is the RSI dose of succinylcholine?",
+  "back": "1.5 mg/kg IV, onset in 45 to 60 seconds and duration of 6 to 10 minutes.",
+  "domain": "airway_respiration_ventilation",
+  "id": 147
+ },
+ {
+  "chapter": 9,
+  "front": "What is the RSI dose of rocuronium?",
+  "back": "1 mg/kg IV, onset about 60 seconds, lasting 30 to 60 minutes.",
+  "domain": "airway_respiration_ventilation",
+  "id": 148
+ },
+ {
+  "chapter": 9,
+  "front": "List contraindications to succinylcholine.",
+  "back": "Hyperkalemia, burns or crush injury older than about 24 hours, neuromuscular disease, malignant hyperthermia history, pseudocholinesterase deficiency.",
+  "domain": "airway_respiration_ventilation",
+  "id": 149
+ },
+ {
+  "chapter": 9,
+  "front": "What is delayed sequence intubation?",
+  "back": "Giving ketamine about 1 mg/kg to calm a patient so preoxygenation can occur before paralysis.",
+  "domain": "airway_respiration_ventilation",
+  "id": 150
+ },
+ {
+  "chapter": 9,
+  "front": "When is a failed airway declared?",
+  "back": "Three failed attempts, or one attempt with saturation below 90 percent, or inability to oxygenate by other methods.",
+  "domain": "airway_respiration_ventilation",
+  "id": 151
+ },
+ {
+  "chapter": 9,
+  "front": "What size tube is used for surgical cricothyrotomy in adults?",
+  "back": "A cuffed 6.0 tube passed over a bougie after a scalpel incision through the cricothyroid membrane.",
+  "domain": "airway_respiration_ventilation",
+  "id": 152
+ },
+ {
+  "chapter": 9,
+  "front": "What are typical CPAP settings in the field?",
+  "back": "Start at 5 cm of water and titrate up to 10 cm of water.",
+  "domain": "airway_respiration_ventilation",
+  "id": 153
+ },
+ {
+  "chapter": 10,
+  "front": "What does a silent chest in a severe asthmatic mean?",
+  "back": "Minimal air movement and impending respiratory failure; needs immediate ventilatory support.",
+  "domain": "airway_respiration_ventilation",
+  "id": 154
+ },
+ {
+  "chapter": 10,
+  "front": "What is the adult albuterol nebulizer dose?",
+  "back": "2.5 to 5 mg in 3 mL saline, repeated every 20 minutes or given continuously at 10 to 15 mg per hour.",
+  "domain": "airway_respiration_ventilation",
+  "id": 155
+ },
+ {
+  "chapter": 10,
+  "front": "What is the ipratropium nebulizer dose?",
+  "back": "0.5 mg in adults, 0.25 to 0.5 mg in children, usually with the first treatments.",
+  "domain": "airway_respiration_ventilation",
+  "id": 156
+ },
+ {
+  "chapter": 10,
+  "front": "What is the adult magnesium sulfate dose for life-threatening asthma?",
+  "back": "2 g IV over 10 to 20 minutes; children 25 to 50 mg/kg up to 2 g.",
+  "domain": "airway_respiration_ventilation",
+  "id": 157
+ },
+ {
+  "chapter": 10,
+  "front": "What is the intramuscular epinephrine dose for anaphylaxis?",
+  "back": "0.3 to 0.5 mg of 1 mg/mL in the lateral thigh, or 0.01 mg/kg up to 0.5 mg in children, repeated every 5 to 15 minutes.",
+  "domain": "airway_respiration_ventilation",
+  "id": 158
+ },
+ {
+  "chapter": 10,
+  "front": "What is the dexamethasone dose for croup or pediatric asthma?",
+  "back": "0.6 mg/kg once, up to 16 mg.",
+  "domain": "airway_respiration_ventilation",
+  "id": 159
+ },
+ {
+  "chapter": 10,
+  "front": "How is sublingual nitroglycerin dosed for pulmonary edema?",
+  "back": "0.4 mg every 3 to 5 minutes if systolic pressure is above 100 mmHg.",
+  "domain": "airway_respiration_ventilation",
+  "id": 160
+ },
+ {
+  "chapter": 10,
+  "front": "When is nitroglycerin contraindicated?",
+  "back": "With sildenafil or vardenafil in 24 hours, tadalafil in 48 hours, right ventricular infarct or hypotension.",
+  "domain": "airway_respiration_ventilation",
+  "id": 161
+ },
+ {
+  "chapter": 10,
+  "front": "What first-line treatment relieves cardiogenic pulmonary edema in an awake patient?",
+  "back": "CPAP at 5 to 10 cm of water plus nitroglycerin when pressure allows.",
+  "domain": "airway_respiration_ventilation",
+  "id": 162
+ },
+ {
+  "chapter": 10,
+  "front": "What are classic signs of tension pneumothorax?",
+  "back": "Severe distress, absent breath sounds on one side, hypotension, distended neck veins and late tracheal deviation.",
+  "domain": "airway_respiration_ventilation",
+  "id": 163
+ },
+ {
+  "chapter": 10,
+  "front": "What are the needle decompression sites and catheter size?",
+  "back": "Second intercostal space midclavicular or fourth to fifth space anterior axillary line, using a 3.25 inch (8 cm) catheter over the rib.",
+  "domain": "airway_respiration_ventilation",
+  "id": 164
+ },
+ {
+  "chapter": 10,
+  "front": "What are classic signs of pulmonary embolism?",
+  "back": "Sudden dyspnea, pleuritic pain, tachycardia, hypoxia with clear lungs and a low ETCO2, after surgery or long travel.",
+  "domain": "airway_respiration_ventilation",
+  "id": 165
+ },
+ {
+  "chapter": 10,
+  "front": "What are the signs of croup?",
+  "back": "Barking cough, inspiratory stridor and hoarseness in a child aged 6 months to 3 years, with a steeple sign.",
+  "domain": "airway_respiration_ventilation",
+  "id": 166
+ },
+ {
+  "chapter": 10,
+  "front": "What is the nebulized epinephrine dose for croup?",
+  "back": "Racemic epinephrine 0.5 mL of 2.25 percent in 3 mL saline, or 5 mL of 1 mg/mL epinephrine.",
+  "domain": "airway_respiration_ventilation",
+  "id": 167
+ },
+ {
+  "chapter": 10,
+  "front": "What are the signs of epiglottitis and the key rule?",
+  "back": "Toxic fever, drooling, muffled voice and tripod posture; never examine the throat or agitate the child.",
+  "domain": "airway_respiration_ventilation",
+  "id": 168
+ },
+ {
+  "chapter": 10,
+  "front": "Which virus most often causes bronchiolitis?",
+  "back": "Respiratory syncytial virus in infants under 2 years; treatment is supportive with suction and oxygen.",
+  "domain": "airway_respiration_ventilation",
+  "id": 169
+ },
+ {
+  "chapter": 10,
+  "front": "What is the first-line drug for anaphylaxis?",
+  "back": "Intramuscular epinephrine, with diphenhydramine, albuterol and fluids as adjuncts.",
+  "domain": "airway_respiration_ventilation",
+  "id": 170
+ },
+ {
+  "chapter": 11,
+  "front": "What is the intrinsic rate of the SA node, the AV junction and the ventricles?",
+  "back": "SA node 60 to 100 per minute, AV junction 40 to 60, ventricular cells 20 to 40. Slower pacemakers take over only when faster ones fail.",
+  "domain": "cardiology_resuscitation",
+  "id": 171
+ },
+ {
+  "chapter": 11,
+  "front": "How long is one small box and one large box on ECG paper at 25 mm/s?",
+  "back": "A small box is 0.04 seconds and a large box (5 small boxes) is 0.20 seconds. Five large boxes equal 1 second.",
+  "domain": "cardiology_resuscitation",
+  "id": 172
+ },
+ {
+  "chapter": 11,
+  "front": "What is the normal PR interval?",
+  "back": "0.12 to 0.20 seconds, which is 3 to 5 small boxes, measured from the start of the P wave to the start of the QRS.",
+  "domain": "cardiology_resuscitation",
+  "id": 173
+ },
+ {
+  "chapter": 11,
+  "front": "What QRS duration defines a narrow versus a wide complex?",
+  "back": "Narrow is 0.10 seconds or less and wide is 0.12 seconds or more. Wide complexes suggest a ventricular origin or a conduction block below the AV node.",
+  "domain": "cardiology_resuscitation",
+  "id": 174
+ },
+ {
+  "chapter": 11,
+  "front": "How do you estimate the rate of an irregular rhythm?",
+  "back": "Count the QRS complexes in a 6-second strip and multiply by 10. The large box method works only for regular rhythms.",
+  "domain": "cardiology_resuscitation",
+  "id": 175
+ },
+ {
+  "chapter": 11,
+  "front": "What rate does a regular rhythm have with 4 large boxes between R waves?",
+  "back": "75 per minute. The sequence is 300, 150, 100, 75, 60, 50 for 1 through 6 large boxes.",
+  "domain": "cardiology_resuscitation",
+  "id": 176
+ },
+ {
+  "chapter": 11,
+  "front": "What does the P wave represent?",
+  "back": "Atrial depolarization, the spread of the impulse across the atria that triggers atrial contraction.",
+  "domain": "cardiology_resuscitation",
+  "id": 177
+ },
+ {
+  "chapter": 11,
+  "front": "What does the T wave represent?",
+  "back": "Ventricular repolarization, the recovery phase in which the ventricular cells reset. It is normally upright and asymmetric in most leads.",
+  "domain": "cardiology_resuscitation",
+  "id": 178
+ },
+ {
+  "chapter": 11,
+  "front": "What is the correct location of V1 and V2?",
+  "back": "Both lie in the fourth intercostal space. V1 is at the right sternal border and V2 is at the left sternal border.",
+  "domain": "cardiology_resuscitation",
+  "id": 179
+ },
+ {
+  "chapter": 11,
+  "front": "Where is lead V4 placed?",
+  "back": "Fifth intercostal space at the midclavicular line. V5 is at the same level at the anterior axillary line and V6 at the midaxillary line.",
+  "domain": "cardiology_resuscitation",
+  "id": 180
+ },
+ {
+  "chapter": 11,
+  "front": "Which leads view the inferior wall of the heart?",
+  "back": "Leads II, III and aVF.",
+  "domain": "cardiology_resuscitation",
+  "id": 181
+ },
+ {
+  "chapter": 11,
+  "front": "Which leads view the lateral wall?",
+  "back": "Leads I, aVL, V5 and V6.",
+  "domain": "cardiology_resuscitation",
+  "id": 182
+ },
+ {
+  "chapter": 11,
+  "front": "What do positive lead I and negative aVF indicate about the axis?",
+  "back": "Left axis deviation. A normal axis is positive in both lead I and aVF, and right axis deviation is negative in I and positive in aVF.",
+  "domain": "cardiology_resuscitation",
+  "id": 183
+ },
+ {
+  "chapter": 11,
+  "front": "What are the steps of the systematic rhythm method?",
+  "back": "Rate, regularity, P waves, PR interval and QRS width, then treat the patient. Always match the monitor to the pulse.",
+  "domain": "cardiology_resuscitation",
+  "id": 184
+ },
+ {
+  "chapter": 11,
+  "front": "What is the pattern of sinus arrhythmia and who gets it?",
+  "back": "Rate speeds on inspiration and slows on expiration with normal P waves and PR. Common in children and young adults and needs no treatment.",
+  "domain": "cardiology_resuscitation",
+  "id": 185
+ },
+ {
+  "chapter": 11,
+  "front": "What does muscle tremor artifact look like and how is it corrected?",
+  "back": "A fuzzy, jagged irregular baseline from shivering or tremor. Warm and relax the patient, move electrodes off muscle and confirm with the pulse.",
+  "domain": "cardiology_resuscitation",
+  "id": 186
+ },
+ {
+  "chapter": 11,
+  "front": "What does a pacing spike with no following QRS indicate?",
+  "back": "Failure to capture. The pacemaker fires but the heart does not respond, from a displaced lead, low battery or high threshold.",
+  "domain": "cardiology_resuscitation",
+  "id": 187
+ },
+ {
+  "chapter": 12,
+  "front": "What defines an unstable patient with an arrhythmia?",
+  "back": "Hypotension, acutely altered mental status, signs of shock, ischemic chest discomfort or acute heart failure caused by the rhythm.",
+  "domain": "cardiology_resuscitation",
+  "id": 188
+ },
+ {
+  "chapter": 12,
+  "front": "How should a regular wide-complex tachycardia of unknown origin be treated?",
+  "back": "As ventricular tachycardia. Cardiovert if unstable, or give amiodarone 150 mg IV over 10 minutes if stable.",
+  "domain": "cardiology_resuscitation",
+  "id": 189
+ },
+ {
+  "chapter": 12,
+  "front": "What is the first-line drug for symptomatic bradycardia and its dose?",
+  "back": "Atropine 1 mg IV or IO every 3 to 5 minutes, to a maximum of 3 mg.",
+  "domain": "cardiology_resuscitation",
+  "id": 190
+ },
+ {
+  "chapter": 12,
+  "front": "What are the options after atropine fails in symptomatic bradycardia?",
+  "back": "Transcutaneous pacing, dopamine 5 to 20 micrograms per kilogram per minute or epinephrine 2 to 10 micrograms per minute.",
+  "domain": "cardiology_resuscitation",
+  "id": 191
+ },
+ {
+  "chapter": 12,
+  "front": "What is the adult adenosine dose for stable SVT?",
+  "back": "6 mg rapid IV push followed by a saline flush, then 12 mg if needed. Use 3 mg with dipyridamole, carbamazepine, a transplanted heart or a central line.",
+  "domain": "cardiology_resuscitation",
+  "id": 192
+ },
+ {
+  "chapter": 12,
+  "front": "What is the pediatric adenosine dose?",
+  "back": "First dose 0.1 mg/kg (maximum 6 mg), second dose 0.2 mg/kg (maximum 12 mg), by rapid IV or IO push.",
+  "domain": "cardiology_resuscitation",
+  "id": 193
+ },
+ {
+  "chapter": 12,
+  "front": "What is the modified Valsalva maneuver?",
+  "back": "Strain against resistance for 15 seconds while semi-recumbent, then lie flat quickly with legs raised for 15 to 30 seconds.",
+  "domain": "cardiology_resuscitation",
+  "id": 194
+ },
+ {
+  "chapter": 12,
+  "front": "What energy is used for synchronized cardioversion of atrial fibrillation?",
+  "back": "120 to 200 joules biphasic, per the manufacturer. Narrow regular rhythms start at 50 to 100 joules.",
+  "domain": "cardiology_resuscitation",
+  "id": 195
+ },
+ {
+  "chapter": 12,
+  "front": "How does atrial fibrillation appear on the strip?",
+  "back": "Irregularly irregular rhythm with no P waves, a fibrillatory baseline and usually a narrow QRS.",
+  "domain": "cardiology_resuscitation",
+  "id": 196
+ },
+ {
+  "chapter": 12,
+  "front": "What ventricular rate suggests atrial flutter with 2:1 conduction?",
+  "back": "About 150 per minute, regular, with sawtooth flutter waves at an atrial rate near 300.",
+  "domain": "cardiology_resuscitation",
+  "id": 197
+ },
+ {
+  "chapter": 12,
+  "front": "What is the rate-control drug and dose for stable atrial fibrillation with rapid response?",
+  "back": "Diltiazem 0.25 mg/kg (usually 15 to 20 mg) IV over 2 minutes, with 0.35 mg/kg if needed. Avoid in hypotension and heart failure.",
+  "domain": "cardiology_resuscitation",
+  "id": 198
+ },
+ {
+  "chapter": 12,
+  "front": "Why must AV nodal blockers be avoided in WPW with atrial fibrillation?",
+  "back": "They can speed conduction over the accessory pathway and cause ventricular fibrillation. Use cardioversion or procainamide instead.",
+  "domain": "cardiology_resuscitation",
+  "id": 199
+ },
+ {
+  "chapter": 12,
+  "front": "What distinguishes second-degree type I from type II AV block?",
+  "back": "Type I has a PR that lengthens until a beat drops. Type II has a constant PR with sudden dropped QRS complexes and a risk of complete block.",
+  "domain": "cardiology_resuscitation",
+  "id": 200
+ },
+ {
+  "chapter": 12,
+  "front": "What defines third-degree AV block on the strip?",
+  "back": "Regular P waves and regular QRS complexes that are independent of each other, with a slow escape rhythm. Unstable patients need pacing.",
+  "domain": "cardiology_resuscitation",
+  "id": 201
+ },
+ {
+  "chapter": 12,
+  "front": "How is torsades de pointes with a pulse treated?",
+  "back": "Magnesium sulfate 1 to 2 grams IV over 5 to 20 minutes and removal of QT-prolonging drugs. Defibrillate if pulseless.",
+  "domain": "cardiology_resuscitation",
+  "id": 202
+ },
+ {
+  "chapter": 12,
+  "front": "What is the treatment for confirmed asystole?",
+  "back": "High-quality CPR, epinephrine 1 mg every 3 to 5 minutes and a search for reversible causes. Shocks do not help.",
+  "domain": "cardiology_resuscitation",
+  "id": 203
+ },
+ {
+  "chapter": 12,
+  "front": "What are the Hs and Ts?",
+  "back": "Hypovolemia, hypoxia, hydrogen ion, hypo or hyperkalemia, hypothermia, tension pneumothorax, tamponade, toxins and thrombosis (pulmonary or coronary).",
+  "domain": "cardiology_resuscitation",
+  "id": 204
+ },
+ {
+  "chapter": 13,
+  "front": "What causes most acute coronary syndromes?",
+  "back": "Rupture or erosion of a coronary plaque with thrombus formation that partly or completely blocks the artery.",
+  "domain": "cardiology_resuscitation",
+  "id": 205
+ },
+ {
+  "chapter": 13,
+  "front": "How are unstable angina, NSTEMI and STEMI distinguished?",
+  "back": "Unstable angina has no troponin rise, NSTEMI has a troponin rise without ST elevation, and STEMI has ST elevation from complete occlusion.",
+  "domain": "cardiology_resuscitation",
+  "id": 206
+ },
+ {
+  "chapter": 13,
+  "front": "What is the STEMI ECG criterion in most leads?",
+  "back": "New ST elevation at the J point of at least 1 mm in two contiguous leads, except in V2 and V3.",
+  "domain": "cardiology_resuscitation",
+  "id": 207
+ },
+ {
+  "chapter": 13,
+  "front": "What are the V2 and V3 ST elevation thresholds?",
+  "back": "At least 2 mm in men 40 and older, 2.5 mm in men under 40 and 1.5 mm in women.",
+  "domain": "cardiology_resuscitation",
+  "id": 208
+ },
+ {
+  "chapter": 13,
+  "front": "Which artery causes ST elevation in V1 to V4?",
+  "back": "The left anterior descending artery, producing an anterior or anteroseptal infarction.",
+  "domain": "cardiology_resuscitation",
+  "id": 209
+ },
+ {
+  "chapter": 13,
+  "front": "Which artery usually causes ST elevation in II, III and aVF?",
+  "back": "The right coronary artery, producing an inferior infarction that may involve the right ventricle.",
+  "domain": "cardiology_resuscitation",
+  "id": 210
+ },
+ {
+  "chapter": 13,
+  "front": "Which leads view the lateral wall and which artery is usually responsible?",
+  "back": "Leads I, aVL, V5 and V6, usually the left circumflex or a diagonal branch of the LAD.",
+  "domain": "cardiology_resuscitation",
+  "id": 211
+ },
+ {
+  "chapter": 13,
+  "front": "What is the classic triad of right ventricular infarction?",
+  "back": "Hypotension, distended neck veins and clear lungs in the setting of an inferior infarction.",
+  "domain": "cardiology_resuscitation",
+  "id": 212
+ },
+ {
+  "chapter": 13,
+  "front": "Where is lead V4R placed and what finding is significant?",
+  "back": "Fifth intercostal space at the right midclavicular line. ST elevation of 1 mm or more suggests right ventricular infarction.",
+  "domain": "cardiology_resuscitation",
+  "id": 213
+ },
+ {
+  "chapter": 13,
+  "front": "What ECG pattern suggests a posterior infarction?",
+  "back": "ST depression and tall R waves in V1 to V3. Confirm with V7 to V9 showing at least 0.5 mm of ST elevation.",
+  "domain": "cardiology_resuscitation",
+  "id": 214
+ },
+ {
+  "chapter": 13,
+  "front": "What is the aspirin dose for suspected ACS?",
+  "back": "162 to 325 mg of non-enteric-coated aspirin, chewed. Four 81 mg tablets equal 324 mg.",
+  "domain": "cardiology_resuscitation",
+  "id": 215
+ },
+ {
+  "chapter": 13,
+  "front": "What is the standard nitroglycerin dose in ACS?",
+  "back": "0.4 mg sublingual every 5 minutes for up to 3 doses when the systolic pressure is at least 90 to 100 mmHg.",
+  "domain": "cardiology_resuscitation",
+  "id": 216
+ },
+ {
+  "chapter": 13,
+  "front": "What are the contraindications to nitroglycerin?",
+  "back": "Hypotension, suspected right ventricular infarction, and sildenafil or vardenafil within 24 hours or tadalafil within 48 hours.",
+  "domain": "cardiology_resuscitation",
+  "id": 217
+ },
+ {
+  "chapter": 13,
+  "front": "When is oxygen given in suspected ACS?",
+  "back": "When the saturation is below 90 percent (some protocols say 94), or with respiratory distress or shock. Routine oxygen is not helpful.",
+  "domain": "cardiology_resuscitation",
+  "id": 218
+ },
+ {
+  "chapter": 13,
+  "front": "What fentanyl dose is used for ACS pain unrelieved by nitroglycerin?",
+  "back": "25 to 50 micrograms IV, about 0.5 to 1 microgram per kilogram, repeated cautiously.",
+  "domain": "cardiology_resuscitation",
+  "id": 219
+ },
+ {
+  "chapter": 13,
+  "front": "What are the system time goals for reperfusion in STEMI?",
+  "back": "First medical contact to device 90 minutes or less for PCI, and door-to-needle 30 minutes or less for fibrinolysis.",
+  "domain": "cardiology_resuscitation",
+  "id": 220
+ },
+ {
+  "chapter": 13,
+  "front": "How does pericarditis look on the ECG?",
+  "back": "Diffuse concave ST elevation, PR depression and reciprocal PR elevation in aVR. The pain eases when sitting up and leaning forward.",
+  "domain": "cardiology_resuscitation",
+  "id": 221
+ },
+ {
+  "chapter": 14,
+  "front": "What are the adult CPR rate and depth?",
+  "back": "100 to 120 compressions per minute, at least 2 inches (5 cm) and not more than 2.4 inches (6 cm), with full chest recoil.",
+  "domain": "cardiology_resuscitation",
+  "id": 222
+ },
+ {
+  "chapter": 14,
+  "front": "How often should compressors rotate and how long may pauses last?",
+  "back": "Every 2 minutes, or sooner with fatigue, and any pause should be under 10 seconds.",
+  "domain": "cardiology_resuscitation",
+  "id": 223
+ },
+ {
+  "chapter": 14,
+  "front": "What is the adult ventilation rate with an advanced airway?",
+  "back": "1 breath every 6 seconds, about 10 per minute, with continuous compressions.",
+  "domain": "cardiology_resuscitation",
+  "id": 224
+ },
+ {
+  "chapter": 14,
+  "front": "What is the target compression fraction?",
+  "back": "Above 60 percent of arrest time, ideally 80 percent or more.",
+  "domain": "cardiology_resuscitation",
+  "id": 225
+ },
+ {
+  "chapter": 14,
+  "front": "What energy does a biphasic defibrillator typically use for adults?",
+  "back": "The manufacturer's recommended dose, usually 120 to 200 joules, or the maximum if unknown. Monophasic devices use 360 joules.",
+  "domain": "cardiology_resuscitation",
+  "id": 226
+ },
+ {
+  "chapter": 14,
+  "front": "How far from an implanted device should pads be placed?",
+  "back": "At least 8 cm (about 3 inches), or in the anterior-posterior position. Do not delay the shock.",
+  "domain": "cardiology_resuscitation",
+  "id": 227
+ },
+ {
+  "chapter": 14,
+  "front": "When is epinephrine given in a shockable arrest?",
+  "back": "1 mg IV or IO after the second shock fails, then every 3 to 5 minutes.",
+  "domain": "cardiology_resuscitation",
+  "id": 228
+ },
+ {
+  "chapter": 14,
+  "front": "What is the amiodarone dose in cardiac arrest?",
+  "back": "300 mg IV or IO after the third shock, then 150 mg if VF or pulseless VT persists.",
+  "domain": "cardiology_resuscitation",
+  "id": 229
+ },
+ {
+  "chapter": 14,
+  "front": "What is the lidocaine dose in cardiac arrest?",
+  "back": "1 to 1.5 mg/kg IV or IO, then 0.5 to 0.75 mg/kg. It is an alternative to amiodarone.",
+  "domain": "cardiology_resuscitation",
+  "id": 230
+ },
+ {
+  "chapter": 14,
+  "front": "When should epinephrine be given in asystole or PEA?",
+  "back": "As soon as access is available, ideally within 5 minutes, then 1 mg every 3 to 5 minutes.",
+  "domain": "cardiology_resuscitation",
+  "id": 231
+ },
+ {
+  "chapter": 14,
+  "front": "What does a sudden EtCO2 rise to 35 to 40 mmHg during CPR suggest?",
+  "back": "Return of spontaneous circulation. Pause at the next scheduled check to confirm a pulse.",
+  "domain": "cardiology_resuscitation",
+  "id": 232
+ },
+ {
+  "chapter": 14,
+  "front": "How is hypothermic cardiac arrest treated?",
+  "back": "Check for a pulse up to 60 seconds, start CPR, give one shock for VF, rewarm and withhold further shocks and drugs until warm.",
+  "domain": "cardiology_resuscitation",
+  "id": 233
+ },
+ {
+  "chapter": 14,
+  "front": "What is the key maneuver in cardiac arrest in late pregnancy?",
+  "back": "Manual left uterine displacement during compressions on a firm surface, for pregnancies at about 20 weeks or more.",
+  "domain": "cardiology_resuscitation",
+  "id": 234
+ },
+ {
+  "chapter": 14,
+  "front": "What is the priority in a drowning arrest?",
+  "back": "Ventilation and oxygenation, because the cause is hypoxia. Begin with rescue breaths and then compressions.",
+  "domain": "cardiology_resuscitation",
+  "id": 235
+ },
+ {
+  "chapter": 14,
+  "front": "What are the post-ROSC targets for pressure and oxygen?",
+  "back": "Systolic at least 90 and mean arterial pressure at least 65, saturation 92 to 98 percent and EtCO2 35 to 45 mmHg.",
+  "domain": "cardiology_resuscitation",
+  "id": 236
+ },
+ {
+  "chapter": 14,
+  "front": "What does the BLS termination of resuscitation rule require?",
+  "back": "The arrest was not witnessed by EMS, no shock was given and there was no return of circulation before transport.",
+  "domain": "cardiology_resuscitation",
+  "id": 237
+ },
+ {
+  "chapter": 14,
+  "front": "What are pediatric defibrillation doses and the epinephrine dose?",
+  "back": "Shocks at 2 then 4 joules per kilogram, up to 10 joules per kilogram, and epinephrine 0.01 mg/kg every 3 to 5 minutes.",
+  "domain": "cardiology_resuscitation",
+  "id": 238
+ },
+ {
+  "chapter": 15,
+  "front": "What is the shock index and what value is abnormal?",
+  "back": "Heart rate divided by systolic pressure. Normal is about 0.5 to 0.7, and above 0.9 suggests shock.",
+  "domain": "cardiology_resuscitation",
+  "id": 239
+ },
+ {
+  "chapter": 15,
+  "front": "What are the four main types of shock?",
+  "back": "Hypovolemic, cardiogenic, obstructive and distributive.",
+  "domain": "cardiology_resuscitation",
+  "id": 240
+ },
+ {
+  "chapter": 15,
+  "front": "What are the signs of compensated shock?",
+  "back": "Anxiety, fast pulse, cool pale or clammy skin, delayed capillary refill and rapid breathing with a normal or near-normal blood pressure.",
+  "domain": "cardiology_resuscitation",
+  "id": 241
+ },
+ {
+  "chapter": 15,
+  "front": "What is the minimum acceptable systolic pressure in a child aged 1 to 10 years?",
+  "back": "70 plus twice the age in years. Hypotension in a child is a late and ominous sign.",
+  "domain": "cardiology_resuscitation",
+  "id": 242
+ },
+ {
+  "chapter": 15,
+  "front": "What is the pediatric fluid bolus for hypovolemic shock?",
+  "back": "20 mL/kg of isotonic crystalloid, reassessing perfusion after each bolus.",
+  "domain": "cardiology_resuscitation",
+  "id": 243
+ },
+ {
+  "chapter": 15,
+  "front": "What is permissive hypotension?",
+  "back": "Allowing a systolic pressure of 80 to 90 mmHg in uncontrolled torso bleeding without head injury, using small boluses to avoid dislodging clots.",
+  "domain": "cardiology_resuscitation",
+  "id": 244
+ },
+ {
+  "chapter": 15,
+  "front": "How is hemorrhage class III defined?",
+  "back": "A loss of 30 to 40 percent of blood volume, about 1500 to 2000 mL, with hypotension, pulse above 120 and confusion.",
+  "domain": "cardiology_resuscitation",
+  "id": 245
+ },
+ {
+  "chapter": 15,
+  "front": "What is the field treatment for acute pulmonary edema?",
+  "back": "Sit upright, CPAP at 5 to 10 cm H2O and nitroglycerin 0.4 mg sublingual if systolic pressure is above 100.",
+  "domain": "cardiology_resuscitation",
+  "id": 246
+ },
+ {
+  "chapter": 15,
+  "front": "How is cardiogenic shock treated differently from hypovolemic shock?",
+  "back": "Avoid large fluid boluses and nitroglycerin, and support the pressure with norepinephrine or dopamine.",
+  "domain": "cardiology_resuscitation",
+  "id": 247
+ },
+ {
+  "chapter": 15,
+  "front": "What is Beck triad?",
+  "back": "Hypotension, distended neck veins and muffled heart sounds, the classic findings of cardiac tamponade.",
+  "domain": "cardiology_resuscitation",
+  "id": 248
+ },
+ {
+  "chapter": 15,
+  "front": "What is pulsus paradoxus?",
+  "back": "A drop in systolic pressure of more than 10 mmHg during inspiration, seen in cardiac tamponade.",
+  "domain": "cardiology_resuscitation",
+  "id": 249
+ },
+ {
+  "chapter": 15,
+  "front": "What is the classic triad of a ruptured aortic aneurysm?",
+  "back": "Abdominal or back pain, hypotension and a pulsatile abdominal mass. Do not palpate deeply.",
+  "domain": "cardiology_resuscitation",
+  "id": 250
+ },
+ {
+  "chapter": 15,
+  "front": "What is the adult epinephrine dose for anaphylaxis?",
+  "back": "0.3 to 0.5 mg of the 1 mg/mL concentration IM in the lateral thigh, repeated every 5 to 15 minutes. Children get 0.01 mg/kg up to 0.3 mg.",
+  "domain": "cardiology_resuscitation",
+  "id": 251
+ },
+ {
+  "chapter": 15,
+  "front": "What are the findings of neurogenic shock?",
+  "back": "Hypotension with a slow or normal pulse and warm, dry skin below a spinal injury, typically above T6.",
+  "domain": "cardiology_resuscitation",
+  "id": 252
+ },
+ {
+  "chapter": 15,
+  "front": "How is a hypertensive emergency defined?",
+  "back": "A very high pressure, generally above 180 systolic or 120 diastolic, with acute organ damage. Lower the pressure by no more than 25 percent in the first hour.",
+  "domain": "cardiology_resuscitation",
+  "id": 253
+ },
+ {
+  "chapter": 15,
+  "front": "Which features suggest cardiac syncope?",
+  "back": "Exertional onset, no warning, palpitations, chest pain, abnormal ECG, family history of sudden death and age over 60 with heart disease.",
+  "domain": "cardiology_resuscitation",
+  "id": 254
+ },
+ {
+  "chapter": 15,
+  "front": "What are the typical norepinephrine and epinephrine infusion ranges?",
+  "back": "Norepinephrine is titrated from about 0.05 micrograms per kilogram per minute, and epinephrine is 2 to 10 micrograms per minute.",
+  "domain": "cardiology_resuscitation",
+  "id": 255
+ },
+ {
+  "chapter": 16,
+  "front": "What is the kinetic energy equation and which variable matters most?",
+  "back": "Energy equals one half mass times velocity squared. Speed matters most because doubling it quadruples the energy.",
+  "domain": "trauma",
+  "id": 256
+ },
+ {
+  "chapter": 16,
+  "front": "What are the three collisions in a vehicle crash?",
+  "back": "The vehicle hits an object, the occupant hits the vehicle interior, and the internal organs hit the inside of the body.",
+  "domain": "trauma",
+  "id": 257
+ },
+ {
+  "chapter": 16,
+  "front": "What does MARCH stand for in the trauma primary survey?",
+  "back": "Massive hemorrhage, Airway, Respiration, Circulation, and Hypothermia or head injury.",
+  "domain": "trauma",
+  "id": 258
+ },
+ {
+  "chapter": 16,
+  "front": "What are the CDC red criteria for mental status and systolic pressure in adults?",
+  "back": "Being unable to follow commands (motor GCS below 6) or a systolic blood pressure below 90 mm Hg sends the patient to the highest-level trauma center.",
+  "domain": "trauma",
+  "id": 259
+ },
+ {
+  "chapter": 16,
+  "front": "How is hypotension defined for a child under 10 years in field triage?",
+  "back": "A systolic pressure below 70 plus twice the age in years.",
+  "domain": "trauma",
+  "id": 260
+ },
+ {
+  "chapter": 16,
+  "front": "Where is a tourniquet placed on a bleeding limb?",
+  "back": "About 2 to 3 inches above the wound, never over a joint, tightened until bleeding and the distal pulse stop.",
+  "domain": "trauma",
+  "id": 261
+ },
+ {
+  "chapter": 16,
+  "front": "What should be written on a tourniquet and in the record?",
+  "back": "The time of application.",
+  "domain": "trauma",
+  "id": 262
+ },
+ {
+  "chapter": 16,
+  "front": "How are junctional bleeding wounds controlled?",
+  "back": "Pack the wound tightly with gauze onto the bleeding vessel and hold firm direct pressure for at least 3 minutes.",
+  "domain": "trauma",
+  "id": 263
+ },
+ {
+  "chapter": 16,
+  "front": "Where is a pelvic binder centered?",
+  "back": "Over the greater trochanters of the femurs, not the iliac crests.",
+  "domain": "trauma",
+  "id": 264
+ },
+ {
+  "chapter": 16,
+  "front": "What blood loss defines class I, II, III and IV hemorrhage?",
+  "back": "Class I under 15 percent, II 15 to 30, III 30 to 40, and IV over 40 percent of blood volume.",
+  "domain": "trauma",
+  "id": 265
+ },
+ {
+  "chapter": 16,
+  "front": "Which hemorrhage class first shows a falling systolic pressure?",
+  "back": "Class III, a 30 to 40 percent loss, so hypotension is a late sign.",
+  "domain": "trauma",
+  "id": 266
+ },
+ {
+  "chapter": 16,
+  "front": "What is the target systolic pressure in permissive hypotension?",
+  "back": "About 80 to 90 mm Hg, or a palpable radial pulse with adequate mentation, unless head injury is present.",
+  "domain": "trauma",
+  "id": 267
+ },
+ {
+  "chapter": 16,
+  "front": "When is permissive hypotension not used?",
+  "back": "With suspected traumatic brain injury, where a systolic pressure of at least 110 mm Hg is the usual target.",
+  "domain": "trauma",
+  "id": 268
+ },
+ {
+  "chapter": 16,
+  "front": "What is the adult tranexamic acid dose and time window?",
+  "back": "1 gram IV over 10 minutes within 3 hours of injury.",
+  "domain": "trauma",
+  "id": 269
+ },
+ {
+  "chapter": 16,
+  "front": "What scene time is the goal for a critical trauma patient?",
+  "back": "10 minutes or less.",
+  "domain": "trauma",
+  "id": 270
+ },
+ {
+  "chapter": 16,
+  "front": "Which blood product is used most often prehospital and why?",
+  "back": "Low-titer group O whole blood, because the patient's blood type is unknown.",
+  "domain": "trauma",
+  "id": 271
+ },
+ {
+  "chapter": 16,
+  "front": "Why should you never rock or spring the pelvis to test for a fracture?",
+  "back": "It can break up forming clots and restart bleeding. If a pelvic fracture is suspected from the mechanism or pain, apply a pelvic binder and move the patient as a unit.",
+  "domain": "trauma",
+  "id": 272
+ },
+ {
+  "chapter": 17,
+  "front": "What are the Glasgow Coma Scale ranges for eye, verbal and motor?",
+  "back": "Eye 1 to 4, verbal 1 to 5, and motor 1 to 6, for a total of 3 to 15.",
+  "domain": "trauma",
+  "id": 273
+ },
+ {
+  "chapter": 17,
+  "front": "What GCS range defines mild, moderate and severe brain injury?",
+  "back": "Mild 13 to 15, moderate 9 to 12, severe 8 or less.",
+  "domain": "trauma",
+  "id": 274
+ },
+ {
+  "chapter": 17,
+  "front": "What are the field signs of brain herniation?",
+  "back": "A GCS drop of 2 or more, a fixed dilated pupil, extensor posturing or a worsening motor response.",
+  "domain": "trauma",
+  "id": 275
+ },
+ {
+  "chapter": 17,
+  "front": "What is the Cushing triad?",
+  "back": "Hypertension with a wide pulse pressure, bradycardia and irregular respirations, a late sign of raised intracranial pressure.",
+  "domain": "trauma",
+  "id": 276
+ },
+ {
+  "chapter": 17,
+  "front": "What ETCO2 is targeted in head injury without herniation signs?",
+  "back": "35 to 45 mm Hg.",
+  "domain": "trauma",
+  "id": 277
+ },
+ {
+  "chapter": 17,
+  "front": "When is hyperventilation used in head injury and to what ETCO2?",
+  "back": "Only with signs of herniation, to an ETCO2 of 30 to 35 mm Hg, at about 20 breaths per minute in an adult.",
+  "domain": "trauma",
+  "id": 278
+ },
+ {
+  "chapter": 17,
+  "front": "What oxygen and blood pressure limits are avoided in brain injury?",
+  "back": "Saturation below 90 percent and systolic pressure below 110 mm Hg in most adults.",
+  "domain": "trauma",
+  "id": 279
+ },
+ {
+  "chapter": 17,
+  "front": "What do the NEXUS criteria assess for spinal motion restriction?",
+  "back": "Midline tenderness, focal neurologic deficit, altered alertness, intoxication and a painful distracting injury.",
+  "domain": "trauma",
+  "id": 280
+ },
+ {
+  "chapter": 17,
+  "front": "Is spinal motion restriction routine in penetrating head, neck or torso trauma?",
+  "back": "No, not without a new neurologic deficit.",
+  "domain": "trauma",
+  "id": 281
+ },
+ {
+  "chapter": 17,
+  "front": "How is a tension pneumothorax treated?",
+  "back": "Needle decompression with a 14-gauge needle at least 3.25 inches long at a recommended site.",
+  "domain": "trauma",
+  "id": 282
+ },
+ {
+  "chapter": 17,
+  "front": "What are the two needle decompression sites in an adult?",
+  "back": "Second intercostal space midclavicular line, or fourth or fifth intercostal space anterior axillary line.",
+  "domain": "trauma",
+  "id": 283
+ },
+ {
+  "chapter": 17,
+  "front": "What are the signs of tension pneumothorax?",
+  "back": "Severe distress, absent breath sounds on one side, hypotension, distended neck veins and late tracheal deviation.",
+  "domain": "trauma",
+  "id": 284
+ },
+ {
+  "chapter": 17,
+  "front": "How is an open chest wound treated?",
+  "back": "With a vented occlusive chest seal, watching for developing tension.",
+  "domain": "trauma",
+  "id": 285
+ },
+ {
+  "chapter": 17,
+  "front": "What defines flail chest and its main danger?",
+  "back": "Two or more adjacent ribs broken in two or more places; the main danger is the underlying lung contusion and hypoxia.",
+  "domain": "trauma",
+  "id": 286
+ },
+ {
+  "chapter": 17,
+  "front": "What is Beck's triad?",
+  "back": "Hypotension, distended neck veins and muffled heart sounds in cardiac tamponade.",
+  "domain": "trauma",
+  "id": 287
+ },
+ {
+  "chapter": 17,
+  "front": "How is eviscerated bowel managed?",
+  "back": "Cover with a moist sterile saline dressing and a loose occlusive layer, and do not push it back.",
+  "domain": "trauma",
+  "id": 288
+ },
+ {
+  "chapter": 17,
+  "front": "What does Kehr's sign suggest?",
+  "back": "Left shoulder pain after blunt trauma, suggesting splenic injury with blood irritating the diaphragm.",
+  "domain": "trauma",
+  "id": 289
+ },
+ {
+  "chapter": 18,
+  "front": "What are the adult rule of nines values?",
+  "back": "Head 9, each arm 9, front trunk 18, back trunk 18, each leg 18, groin 1 percent.",
+  "domain": "trauma",
+  "id": 290
+ },
+ {
+  "chapter": 18,
+  "front": "How large is the patient's palm in percent of body surface area?",
+  "back": "About 1 percent, including the fingers.",
+  "domain": "trauma",
+  "id": 291
+ },
+ {
+  "chapter": 18,
+  "front": "Which burn depths are counted in TBSA?",
+  "back": "Only partial-thickness and full-thickness burns; superficial burns are not counted.",
+  "domain": "trauma",
+  "id": 292
+ },
+ {
+  "chapter": 18,
+  "front": "Name key American Burn Association burn center criteria.",
+  "back": "Partial thickness over 10 percent TBSA, any full thickness, face, hands, feet, genitalia, major joints, electrical, chemical and inhalation burns.",
+  "domain": "trauma",
+  "id": 293
+ },
+ {
+  "chapter": 18,
+  "front": "What is the Parkland formula?",
+  "back": "4 mL of lactated Ringer's times kg times percent TBSA over 24 hours, with half given in the first 8 hours from the time of injury.",
+  "domain": "trauma",
+  "id": 294
+ },
+ {
+  "chapter": 18,
+  "front": "What is the rule of 10 for burn fluids?",
+  "back": "For adults of 40 to 80 kg with burns of 20 percent TBSA or more, start at percent TBSA times 10 mL per hour.",
+  "domain": "trauma",
+  "id": 295
+ },
+ {
+  "chapter": 18,
+  "front": "Why is ice never applied to a burn?",
+  "back": "It causes vasoconstriction and deepens the injury, and cooling a large burn risks hypothermia.",
+  "domain": "trauma",
+  "id": 296
+ },
+ {
+  "chapter": 18,
+  "front": "What clues suggest an airway burn?",
+  "back": "Facial burns, singed nasal hair, soot in the mouth or sputum, hoarseness, stridor and swelling of the tongue or lips.",
+  "domain": "trauma",
+  "id": 297
+ },
+ {
+  "chapter": 18,
+  "front": "Why does a pulse oximeter fail in carbon monoxide poisoning?",
+  "back": "It cannot tell carboxyhemoglobin from oxyhemoglobin and reads falsely normal.",
+  "domain": "trauma",
+  "id": 298
+ },
+ {
+  "chapter": 18,
+  "front": "What is the treatment for carbon monoxide poisoning?",
+  "back": "100 percent oxygen, with hyperbaric therapy considered for severe cases.",
+  "domain": "trauma",
+  "id": 299
+ },
+ {
+  "chapter": 18,
+  "front": "What is the adult cyanide antidote dose?",
+  "back": "Hydroxocobalamin 5 grams IV over 15 minutes.",
+  "domain": "trauma",
+  "id": 300
+ },
+ {
+  "chapter": 18,
+  "front": "What first-aid steps treat a chemical burn?",
+  "back": "Brush off dry powder, remove clothing and irrigate with large amounts of water for at least 20 minutes.",
+  "domain": "trauma",
+  "id": 301
+ },
+ {
+  "chapter": 18,
+  "front": "How does lightning triage differ from usual triage?",
+  "back": "Reverse triage: patients in cardiac arrest are treated first because they are most likely to be saved.",
+  "domain": "trauma",
+  "id": 302
+ },
+ {
+  "chapter": 18,
+  "front": "How is an amputated part cared for?",
+  "back": "Wrap in saline-moistened gauze, place in a sealed bag and keep cool on ice without direct contact.",
+  "domain": "trauma",
+  "id": 303
+ },
+ {
+  "chapter": 18,
+  "front": "What should be done before releasing a prolonged crush injury?",
+  "back": "Start a monitor and IV isotonic saline, with calcium and bicarbonate ready for hyperkalemia.",
+  "domain": "trauma",
+  "id": 304
+ },
+ {
+  "chapter": 18,
+  "front": "What is the earliest sign of compartment syndrome?",
+  "back": "Pain out of proportion to the injury that worsens with passive stretch; a pulse may remain present.",
+  "domain": "trauma",
+  "id": 305
+ },
+ {
+  "chapter": 18,
+  "front": "How should a pregnant trauma patient over 20 weeks be positioned?",
+  "back": "Tilted left or with the uterus manually displaced to the left to relieve vena cava compression.",
+  "domain": "trauma",
+  "id": 306
+ },
+ {
+  "chapter": 19,
+  "front": "What does stimulation of alpha-1, beta-1 and beta-2 receptors do?",
+  "back": "Alpha-1 constricts vessels, beta-1 raises heart rate and contractility, beta-2 dilates the airways.",
+  "domain": "medical_ob_gyn",
+  "id": 307
+ },
+ {
+  "chapter": 19,
+  "front": "Why does atropine speed the heart rate?",
+  "back": "It blocks muscarinic receptors and removes the slowing effect of vagal tone.",
+  "domain": "medical_ob_gyn",
+  "id": 308
+ },
+ {
+  "chapter": 19,
+  "front": "What is first-pass metabolism?",
+  "back": "Liver removal of part of an oral drug before it reaches the circulation, which sublingual dosing avoids.",
+  "domain": "medical_ob_gyn",
+  "id": 309
+ },
+ {
+  "chapter": 19,
+  "front": "What is the bioavailability of an IV drug?",
+  "back": "100 percent.",
+  "domain": "medical_ob_gyn",
+  "id": 310
+ },
+ {
+  "chapter": 19,
+  "front": "How long can drug volume safely go in an intranasal dose?",
+  "back": "About 1 mL per nostril, ideally 0.3 to 0.5 mL.",
+  "domain": "medical_ob_gyn",
+  "id": 311
+ },
+ {
+  "chapter": 19,
+  "front": "What are the epinephrine doses for cardiac arrest and anaphylaxis?",
+  "back": "Arrest: 1 mg IV or IO every 3 to 5 minutes. Anaphylaxis: 0.01 mg/kg IM up to 0.5 mg.",
+  "domain": "medical_ob_gyn",
+  "id": 312
+ },
+ {
+  "chapter": 19,
+  "front": "What are the adenosine doses for supraventricular tachycardia?",
+  "back": "6 mg rapid IV push with a flush, then 12 mg if needed.",
+  "domain": "medical_ob_gyn",
+  "id": 313
+ },
+ {
+  "chapter": 19,
+  "front": "What is the nitroglycerin dose and a key contraindication?",
+  "back": "0.4 mg sublingual every 3 to 5 minutes; avoid with hypotension or recent phosphodiesterase inhibitor use.",
+  "domain": "medical_ob_gyn",
+  "id": 314
+ },
+ {
+  "chapter": 19,
+  "front": "What is the adult dextrose dose for hypoglycemia?",
+  "back": "25 grams IV, which is 250 mL of D10 or 50 mL of D50.",
+  "domain": "medical_ob_gyn",
+  "id": 315
+ },
+ {
+  "chapter": 19,
+  "front": "What is the pediatric D10 dose?",
+  "back": "5 mL/kg, delivering 0.5 gram per kilogram.",
+  "domain": "medical_ob_gyn",
+  "id": 316
+ },
+ {
+  "chapter": 19,
+  "front": "What is the glucagon dose for hypoglycemia?",
+  "back": "1 mg IM, or 0.5 mg for a child under 20 kg.",
+  "domain": "medical_ob_gyn",
+  "id": 317
+ },
+ {
+  "chapter": 19,
+  "front": "What is the goal of naloxone in an opioid overdose?",
+  "back": "Adequate breathing, not full wakefulness; give 0.4 to 2 mg IV or 2 to 4 mg IN, titrated.",
+  "domain": "medical_ob_gyn",
+  "id": 318
+ },
+ {
+  "chapter": 19,
+  "front": "What midazolam dose treats status epilepticus IM?",
+  "back": "10 mg for over 40 kg and 5 mg for 13 to 40 kg.",
+  "domain": "medical_ob_gyn",
+  "id": 319
+ },
+ {
+  "chapter": 19,
+  "front": "What is the sub-dissociative ketamine dose for pain?",
+  "back": "0.1 to 0.3 mg/kg slowly IV over about 10 minutes.",
+  "domain": "medical_ob_gyn",
+  "id": 320
+ },
+ {
+  "chapter": 19,
+  "front": "How is a drip rate in drops per minute calculated?",
+  "back": "Volume in mL times the drop factor divided by the time in minutes.",
+  "domain": "medical_ob_gyn",
+  "id": 321
+ },
+ {
+  "chapter": 19,
+  "front": "What are the rights of medication administration?",
+  "back": "Right patient, drug, dose, route, time and documentation, plus reason and response in some lists.",
+  "domain": "medical_ob_gyn",
+  "id": 322
+ },
+ {
+  "chapter": 19,
+  "front": "What are the six rights of medication administration?",
+  "back": "Right patient, right drug, right dose, right route, right time, and right documentation. Check each one before giving any drug, and recheck the drug name and expiration date.",
+  "domain": "medical_ob_gyn",
+  "id": 323
+ },
+ {
+  "chapter": 20,
+  "front": "What does the Cincinnati Prehospital Stroke Scale check?",
+  "back": "Facial droop, arm drift and abnormal speech.",
+  "domain": "medical_ob_gyn",
+  "id": 324
+ },
+ {
+  "chapter": 20,
+  "front": "What does BE-FAST add to FAST?",
+  "back": "Balance and Eyes.",
+  "domain": "medical_ob_gyn",
+  "id": 325
+ },
+ {
+  "chapter": 20,
+  "front": "What does the VAN tool screen for?",
+  "back": "Vision loss, aphasia or neglect after arm weakness, suggesting a large vessel occlusion.",
+  "domain": "medical_ob_gyn",
+  "id": 326
+ },
+ {
+  "chapter": 20,
+  "front": "What RACE score suggests large vessel occlusion?",
+  "back": "A score of 5 or more out of 9.",
+  "domain": "medical_ob_gyn",
+  "id": 327
+ },
+ {
+  "chapter": 20,
+  "front": "What is last known well?",
+  "back": "The last time the patient was known to be free of symptoms, which sets treatment eligibility.",
+  "domain": "medical_ob_gyn",
+  "id": 328
+ },
+ {
+  "chapter": 20,
+  "front": "What is the thrombolysis window in ischemic stroke?",
+  "back": "Generally within 4.5 hours of last known well.",
+  "domain": "medical_ob_gyn",
+  "id": 329
+ },
+ {
+  "chapter": 20,
+  "front": "Which glucose finding mimics stroke and must be checked?",
+  "back": "Hypoglycemia, below 60 mg/dL.",
+  "domain": "medical_ob_gyn",
+  "id": 330
+ },
+ {
+  "chapter": 20,
+  "front": "When is oxygen given to a stroke patient?",
+  "back": "Only if the saturation is below 94 percent.",
+  "domain": "medical_ob_gyn",
+  "id": 331
+ },
+ {
+  "chapter": 20,
+  "front": "Should the prehospital paramedic lower blood pressure in acute stroke?",
+  "back": "No; hypertension may maintain perfusion and the hospital decides.",
+  "domain": "medical_ob_gyn",
+  "id": 332
+ },
+ {
+  "chapter": 20,
+  "front": "What defines status epilepticus?",
+  "back": "A seizure of 5 minutes or longer, or repeated seizures without recovery between them.",
+  "domain": "medical_ob_gyn",
+  "id": 333
+ },
+ {
+  "chapter": 20,
+  "front": "What is the drug of choice for eclamptic seizures?",
+  "back": "Magnesium sulfate 4 to 6 grams IV over 15 to 20 minutes.",
+  "domain": "medical_ob_gyn",
+  "id": 334
+ },
+ {
+  "chapter": 20,
+  "front": "What does AEIOU-TIPS stand for?",
+  "back": "Alcohol, Epilepsy, Insulin, Overdose, Uremia, Trauma, Infection, Psychiatric and Poisoning, Stroke and Shock.",
+  "domain": "medical_ob_gyn",
+  "id": 335
+ },
+ {
+  "chapter": 20,
+  "front": "What are red flags for cardiac syncope?",
+  "back": "Exertion, no prodrome, palpitations, chest pain, family history of sudden death and known heart disease.",
+  "domain": "medical_ob_gyn",
+  "id": 336
+ },
+ {
+  "chapter": 20,
+  "front": "What does the headache mnemonic SNOOP stand for?",
+  "back": "Systemic symptoms, Neurologic findings, Onset sudden, Older age, Pattern change.",
+  "domain": "medical_ob_gyn",
+  "id": 337
+ },
+ {
+  "chapter": 20,
+  "front": "What rash suggests meningococcemia?",
+  "back": "A petechial or purpuric rash that does not blanch under pressure.",
+  "domain": "medical_ob_gyn",
+  "id": 338
+ },
+ {
+  "chapter": 20,
+  "front": "What precautions are used for suspected bacterial meningitis?",
+  "back": "Droplet precautions with a surgical mask.",
+  "domain": "medical_ob_gyn",
+  "id": 339
+ },
+ {
+  "chapter": 20,
+  "front": "How is autonomic dysreflexia treated?",
+  "back": "Sit the patient upright, loosen clothing and remove the trigger, often a blocked catheter or full bladder.",
+  "domain": "medical_ob_gyn",
+  "id": 340
+ },
+ {
+  "chapter": 21,
+  "front": "Glucose cutoff and field treatment for an awake hypoglycemic patient who can swallow?",
+  "back": "Oral glucose 15 to 20 g (gel or juice), then recheck in 15 minutes.",
+  "domain": "medical_ob_gyn",
+  "id": 341
+ },
+ {
+  "chapter": 21,
+  "front": "IV dextrose option commonly preferred over D50 for hypoglycemia, and its dose?",
+  "back": "D10, 125 to 250 mL (12.5 to 25 g), titrated to effect; less tissue injury than D50.",
+  "domain": "medical_ob_gyn",
+  "id": 342
+ },
+ {
+  "chapter": 21,
+  "front": "Glucagon dose for hypoglycemia without IV access?",
+  "back": "1 mg IM in adults and children 20 kg or more; 0.5 mg under 20 kg. It fails in starved or liver-failure patients.",
+  "domain": "medical_ob_gyn",
+  "id": 343
+ },
+ {
+  "chapter": 21,
+  "front": "Why is glucagon unreliable in a chronic alcoholic?",
+  "back": "It needs liver glycogen to work, and alcoholics have depleted stores.",
+  "domain": "medical_ob_gyn",
+  "id": 344
+ },
+ {
+  "chapter": 21,
+  "front": "What breathing pattern marks DKA?",
+  "back": "Kussmaul respirations: deep, rapid, sighing breaths blowing off CO2 to offset acidosis.",
+  "domain": "medical_ob_gyn",
+  "id": 345
+ },
+ {
+  "chapter": 21,
+  "front": "Typical lab picture of DKA?",
+  "back": "Glucose above 250 mg/dL, pH below 7.3, bicarbonate below 18 mEq/L, and positive ketones.",
+  "domain": "medical_ob_gyn",
+  "id": 346
+ },
+ {
+  "chapter": 21,
+  "front": "Which diabetes drug class can cause euglycemic DKA?",
+  "back": "SGLT2 inhibitors such as empagliflozin; ketoacidosis occurs with only mildly raised glucose.",
+  "domain": "medical_ob_gyn",
+  "id": 347
+ },
+ {
+  "chapter": 21,
+  "front": "Pediatric DKA fluid caution?",
+  "back": "Use smaller 10 mL/kg boluses; rapid large volumes are linked to cerebral edema.",
+  "domain": "medical_ob_gyn",
+  "id": 348
+ },
+ {
+  "chapter": 21,
+  "front": "HHS versus DKA: how do they differ in onset and acidosis?",
+  "back": "HHS is slow (days), in older type 2 patients, with glucose above 600 mg/dL, little acidosis and severe dehydration.",
+  "domain": "medical_ob_gyn",
+  "id": 349
+ },
+ {
+  "chapter": 21,
+  "front": "Effective serum osmolality threshold for HHS?",
+  "back": "Above 320 mOsm/kg.",
+  "domain": "medical_ob_gyn",
+  "id": 350
+ },
+ {
+  "chapter": 21,
+  "front": "Classic trigger and presentation of adrenal crisis?",
+  "back": "Abrupt stopping of chronic steroids or a stressor: refractory hypotension, vomiting, weakness, hypoglycemia.",
+  "domain": "medical_ob_gyn",
+  "id": 351
+ },
+ {
+  "chapter": 21,
+  "front": "Prehospital drug for adrenal crisis?",
+  "back": "Hydrocortisone 100 mg IV or IM, with fluid and glucose; dexamethasone is an alternative.",
+  "domain": "medical_ob_gyn",
+  "id": 352
+ },
+ {
+  "chapter": 21,
+  "front": "Which antipyretic should be avoided in thyroid storm and why?",
+  "back": "Aspirin, because it displaces thyroid hormone from binding proteins; use acetaminophen.",
+  "domain": "medical_ob_gyn",
+  "id": 353
+ },
+ {
+  "chapter": 21,
+  "front": "ECG progression of hyperkalemia?",
+  "back": "Peaked T waves, flat P waves, long PR, wide QRS, then sine wave and arrest.",
+  "domain": "medical_ob_gyn",
+  "id": 354
+ },
+ {
+  "chapter": 21,
+  "front": "Hyperkalemia treatment doses in the field?",
+  "back": "Calcium chloride 1 g slowly IV, albuterol 10 to 20 mg nebulized, sodium bicarbonate 50 mEq if acidotic.",
+  "domain": "medical_ob_gyn",
+  "id": 355
+ },
+ {
+  "chapter": 21,
+  "front": "Which arm is protected in a dialysis patient?",
+  "back": "The fistula or graft arm: no cuff, IV or tourniquet.",
+  "domain": "medical_ob_gyn",
+  "id": 356
+ },
+ {
+  "chapter": 22,
+  "front": "Shock index formula and abnormal value?",
+  "back": "Heart rate divided by systolic pressure; above 1.0 suggests shock.",
+  "domain": "medical_ob_gyn",
+  "id": 357
+ },
+ {
+  "chapter": 22,
+  "front": "Classic presentation of ruptured abdominal aortic aneurysm?",
+  "back": "Older man with sudden severe abdominal, flank or back pain, hypotension and sometimes a pulsatile mass.",
+  "domain": "medical_ob_gyn",
+  "id": 358
+ },
+ {
+  "chapter": 22,
+  "front": "Blood pressure goal for suspected ruptured AAA?",
+  "back": "Permissive: systolic around 80 to 90 mmHg with the patient mentating, then rapid transport to vascular surgery.",
+  "domain": "medical_ob_gyn",
+  "id": 359
+ },
+ {
+  "chapter": 22,
+  "front": "Always consider what in a woman of childbearing age with abdominal pain and shock?",
+  "back": "Ruptured ectopic pregnancy.",
+  "domain": "medical_ob_gyn",
+  "id": 360
+ },
+ {
+  "chapter": 22,
+  "front": "Define melena and hematochezia.",
+  "back": "Melena is black tarry stool from digested blood; hematochezia is bright red or maroon rectal blood.",
+  "domain": "medical_ob_gyn",
+  "id": 361
+ },
+ {
+  "chapter": 22,
+  "front": "Where does the upper GI tract end for bleeding classification?",
+  "back": "At the ligament of Treitz (duodenum and jejunum junction).",
+  "domain": "medical_ob_gyn",
+  "id": 362
+ },
+ {
+  "chapter": 22,
+  "front": "Is tranexamic acid recommended for routine GI bleeding?",
+  "back": "No; trials show no benefit and possible harm from clots.",
+  "domain": "medical_ob_gyn",
+  "id": 363
+ },
+ {
+  "chapter": 22,
+  "front": "Where does appendicitis pain typically migrate?",
+  "back": "From around the umbilicus to the right lower quadrant (McBurney point).",
+  "domain": "medical_ob_gyn",
+  "id": 364
+ },
+ {
+  "chapter": 22,
+  "front": "Characteristic pain pattern of pancreatitis?",
+  "back": "Steady epigastric pain boring through to the back, eased by leaning forward, with vomiting.",
+  "domain": "medical_ob_gyn",
+  "id": 365
+ },
+ {
+  "chapter": 22,
+  "front": "What is the Charcot triad?",
+  "back": "Fever, jaundice and right upper quadrant pain, seen in cholangitis.",
+  "domain": "medical_ob_gyn",
+  "id": 366
+ },
+ {
+  "chapter": 22,
+  "front": "Time window for salvaging a torsed testicle?",
+  "back": "Best within about 6 hours of onset.",
+  "domain": "medical_ob_gyn",
+  "id": 367
+ },
+ {
+  "chapter": 22,
+  "front": "Kidney stone with fever means what?",
+  "back": "An infected obstructed kidney: urgent urologic emergency with sepsis risk.",
+  "domain": "medical_ob_gyn",
+  "id": 368
+ },
+ {
+  "chapter": 22,
+  "front": "Fever threshold that makes a sickle cell child an emergency?",
+  "back": "101.3 F (38.5 C) or higher, because of splenic damage and infection risk.",
+  "domain": "medical_ob_gyn",
+  "id": 369
+ },
+ {
+  "chapter": 22,
+  "front": "Sickle cell crisis analgesia and fluid approach?",
+  "back": "Early opioid (fentanyl 1 mcg/kg), keep warm, fluids to normal hydration only, not large boluses.",
+  "domain": "medical_ob_gyn",
+  "id": 370
+ },
+ {
+  "chapter": 22,
+  "front": "Pediatric ondansetron dose?",
+  "back": "0.1 mg/kg IV or IM up to 4 mg.",
+  "domain": "medical_ob_gyn",
+  "id": 371
+ },
+ {
+  "chapter": 22,
+  "front": "Main safety concern with ondansetron?",
+  "back": "QT prolongation; caution in long QT syndrome and electrolyte problems.",
+  "domain": "medical_ob_gyn",
+  "id": 372
+ },
+ {
+  "chapter": 23,
+  "front": "qSOFA criteria?",
+  "back": "Respiratory rate 22 or more, systolic pressure 100 mmHg or less, altered mental status; 2 or more is high risk.",
+  "domain": "medical_ob_gyn",
+  "id": 373
+ },
+ {
+  "chapter": 23,
+  "front": "Sepsis fluid standard for hypotension or lactate 4 mmol/L or more?",
+  "back": "30 mL/kg crystalloid within the first 3 hours.",
+  "domain": "medical_ob_gyn",
+  "id": 374
+ },
+ {
+  "chapter": 23,
+  "front": "First-line vasopressor in septic shock and MAP target?",
+  "back": "Norepinephrine, targeting a MAP of 65 mmHg.",
+  "domain": "medical_ob_gyn",
+  "id": 375
+ },
+ {
+  "chapter": 23,
+  "front": "End-tidal CO2 clue in suspected sepsis?",
+  "back": "A reading below 25 mmHg suggests lactic acidosis.",
+  "domain": "medical_ob_gyn",
+  "id": 376
+ },
+ {
+  "chapter": 23,
+  "front": "Pediatric septic shock bolus?",
+  "back": "10 to 20 mL/kg isotonic fluid, reassessing after each, up to protocol limits.",
+  "domain": "medical_ob_gyn",
+  "id": 377
+ },
+ {
+  "chapter": 23,
+  "front": "Skin finding of meningococcemia?",
+  "back": "Non-blanching petechial or purpuric rash with fever.",
+  "domain": "medical_ob_gyn",
+  "id": 378
+ },
+ {
+  "chapter": 23,
+  "front": "Precautions for meningococcal meningitis?",
+  "back": "Droplet precautions: surgical mask on patient and crew.",
+  "domain": "medical_ob_gyn",
+  "id": 379
+ },
+ {
+  "chapter": 23,
+  "front": "Which diseases need airborne precautions?",
+  "back": "Tuberculosis, measles and chickenpox: fitted N95 for crew and mask on patient.",
+  "domain": "medical_ob_gyn",
+  "id": 380
+ },
+ {
+  "chapter": 23,
+  "front": "Best hand hygiene after C. difficile contact?",
+  "back": "Soap and water, because alcohol does not kill spores.",
+  "domain": "medical_ob_gyn",
+  "id": 381
+ },
+ {
+  "chapter": 23,
+  "front": "Needlestick transmission risk after infected source?",
+  "back": "HBV 6 to 30 percent, HCV about 1.8 percent, HIV about 0.3 percent.",
+  "domain": "medical_ob_gyn",
+  "id": 382
+ },
+ {
+  "chapter": 23,
+  "front": "When to start HIV post-exposure prophylaxis?",
+  "back": "As soon as possible, ideally within 2 hours and no later than 72 hours.",
+  "domain": "medical_ob_gyn",
+  "id": 383
+ },
+ {
+  "chapter": 23,
+  "front": "First aid for a needlestick?",
+  "back": "Wash with soap and water, let it bleed, no bleach, report immediately.",
+  "domain": "medical_ob_gyn",
+  "id": 384
+ },
+ {
+  "chapter": 23,
+  "front": "Anaphylaxis epinephrine dose and site?",
+  "back": "0.01 mg/kg of 1 mg/mL IM (0.3 to 0.5 mg adult, up to 0.3 mg child) in the mid-outer thigh.",
+  "domain": "medical_ob_gyn",
+  "id": 385
+ },
+ {
+  "chapter": 23,
+  "front": "How often can IM epinephrine be repeated?",
+  "back": "Every 5 to 15 minutes if symptoms persist.",
+  "domain": "medical_ob_gyn",
+  "id": 386
+ },
+ {
+  "chapter": 23,
+  "front": "Rescue drug for anaphylaxis in a beta blocker patient?",
+  "back": "Glucagon 1 to 5 mg IV over 5 minutes.",
+  "domain": "medical_ob_gyn",
+  "id": 387
+ },
+ {
+  "chapter": 23,
+  "front": "What causes ACE inhibitor angioedema?",
+  "back": "Bradykinin buildup; it is not histamine mediated and may not respond to epinephrine or antihistamines.",
+  "domain": "medical_ob_gyn",
+  "id": 388
+ },
+ {
+  "chapter": 24,
+  "front": "Poison Help line number in the United States?",
+  "back": "1-800-222-1222.",
+  "domain": "medical_ob_gyn",
+  "id": 389
+ },
+ {
+  "chapter": 24,
+  "front": "Activated charcoal dose and timing?",
+  "back": "1 g/kg (50 g adult) within about 1 hour in an awake patient with a protected airway.",
+  "domain": "medical_ob_gyn",
+  "id": 390
+ },
+ {
+  "chapter": 24,
+  "front": "When is charcoal contraindicated?",
+  "back": "Caustics, hydrocarbons, alcohols, metals such as lithium and iron, or decreased consciousness.",
+  "domain": "medical_ob_gyn",
+  "id": 391
+ },
+ {
+  "chapter": 24,
+  "front": "Cholinergic toxidrome mnemonic?",
+  "back": "SLUDGE or DUMBELS: salivation, lacrimation, urination, defecation, GI upset, emesis, miosis, bradycardia.",
+  "domain": "medical_ob_gyn",
+  "id": 392
+ },
+ {
+  "chapter": 24,
+  "front": "Anticholinergic toxidrome features?",
+  "back": "Hot, dry, red, dilated pupils, delirium, urinary retention and fast heart rate.",
+  "domain": "medical_ob_gyn",
+  "id": 393
+ },
+ {
+  "chapter": 24,
+  "front": "Opioid toxidrome triad?",
+  "back": "Decreased consciousness, slow shallow breathing and pinpoint pupils.",
+  "domain": "medical_ob_gyn",
+  "id": 394
+ },
+ {
+  "chapter": 24,
+  "front": "Order of care for opioid overdose?",
+  "back": "Open the airway and ventilate with oxygen first, then give naloxone.",
+  "domain": "medical_ob_gyn",
+  "id": 395
+ },
+ {
+  "chapter": 24,
+  "front": "Naloxone adult dosing?",
+  "back": "2 to 4 mg intranasal, or 0.4 to 2 mg IM or IV, titrated; children 0.1 mg/kg up to 2 mg.",
+  "domain": "medical_ob_gyn",
+  "id": 396
+ },
+ {
+  "chapter": 24,
+  "front": "Why monitor after naloxone?",
+  "back": "It lasts 30 to 90 minutes and many opioids last longer, so breathing can fail again.",
+  "domain": "medical_ob_gyn",
+  "id": 397
+ },
+ {
+  "chapter": 24,
+  "front": "Toxic acetaminophen dose and antidote?",
+  "back": "Above about 150 mg/kg or 7.5 to 10 g; N-acetylcysteine, best within 8 to 10 hours.",
+  "domain": "medical_ob_gyn",
+  "id": 398
+ },
+ {
+  "chapter": 24,
+  "front": "Tricyclic overdose ECG sign and treatment?",
+  "back": "QRS over 100 ms; sodium bicarbonate 1 to 2 mEq/kg IV.",
+  "domain": "medical_ob_gyn",
+  "id": 399
+ },
+ {
+  "chapter": 24,
+  "front": "Antidotes for beta blocker and calcium channel blocker overdose?",
+  "back": "Glucagon 3 to 5 mg IV for beta blockers; calcium chloride 1 to 3 g IV for calcium channel blockers.",
+  "domain": "medical_ob_gyn",
+  "id": 400
+ },
+ {
+  "chapter": 24,
+  "front": "Why is pulse oximetry unreliable in carbon monoxide poisoning?",
+  "back": "It reads carboxyhemoglobin as oxyhemoglobin, giving a falsely normal saturation.",
+  "domain": "medical_ob_gyn",
+  "id": 401
+ },
+ {
+  "chapter": 24,
+  "front": "Cyanide antidote and dose?",
+  "back": "Hydroxocobalamin 5 g IV over 15 minutes (70 mg/kg in children).",
+  "domain": "medical_ob_gyn",
+  "id": 402
+ },
+ {
+  "chapter": 24,
+  "front": "Endpoint of atropine in organophosphate poisoning?",
+  "back": "Dry chest secretions and clear lungs, not heart rate; start 2 to 4 mg and double every 3 to 5 minutes.",
+  "domain": "medical_ob_gyn",
+  "id": 403
+ },
+ {
+  "chapter": 24,
+  "front": "First-line drug for stimulant agitation and seizures?",
+  "back": "A benzodiazepine such as midazolam or diazepam, with cooling.",
+  "domain": "medical_ob_gyn",
+  "id": 404
+ },
+ {
+  "chapter": 25,
+  "front": "What is the first priority at a behavioral call?",
+  "back": "Scene safety, with an exit, two arm lengths of distance and law enforcement for weapons.",
+  "domain": "medical_ob_gyn",
+  "id": 405
+ },
+ {
+  "chapter": 25,
+  "front": "Name common medical causes of sudden behavior change.",
+  "back": "Hypoglycemia, hypoxia, infection, stroke, head injury, drugs, withdrawal and thyroid or electrolyte disorders.",
+  "domain": "medical_ob_gyn",
+  "id": 406
+ },
+ {
+  "chapter": 25,
+  "front": "Which delirium features separate it from dementia?",
+  "back": "Acute onset, fluctuating course and inattention.",
+  "domain": "medical_ob_gyn",
+  "id": 407
+ },
+ {
+  "chapter": 25,
+  "front": "What does AEIOU-TIPS remind you of?",
+  "back": "Alcohol, epilepsy, insulin, overdose, uremia, trauma, infection, poisons, psychosis, stroke.",
+  "domain": "medical_ob_gyn",
+  "id": 408
+ },
+ {
+  "chapter": 25,
+  "front": "Four elements of decision-making capacity?",
+  "back": "Understand, appreciate, reason and express a consistent choice.",
+  "domain": "medical_ob_gyn",
+  "id": 409
+ },
+ {
+  "chapter": 25,
+  "front": "Key de-escalation techniques?",
+  "back": "Calm voice, short sentences, active listening, offering choices, no arguing and reduced stimulation.",
+  "domain": "medical_ob_gyn",
+  "id": 410
+ },
+ {
+  "chapter": 25,
+  "front": "Should you ask a patient directly about suicide?",
+  "back": "Yes; asking does not raise risk and reveals plan, means and intent.",
+  "domain": "medical_ob_gyn",
+  "id": 411
+ },
+ {
+  "chapter": 25,
+  "front": "Which risk factor best predicts suicide?",
+  "back": "A previous suicide attempt.",
+  "domain": "medical_ob_gyn",
+  "id": 412
+ },
+ {
+  "chapter": 25,
+  "front": "Suicide and crisis hotline number?",
+  "back": "988 by call or text in the United States.",
+  "domain": "medical_ob_gyn",
+  "id": 413
+ },
+ {
+  "chapter": 25,
+  "front": "What is the least restrictive principle?",
+  "back": "Use words first, then the simplest effective physical or chemical measure only if danger persists.",
+  "domain": "medical_ob_gyn",
+  "id": 414
+ },
+ {
+  "chapter": 25,
+  "front": "Restraint position rules?",
+  "back": "Supine or lateral; never prone, never hogtied, and no pressure on the back, chest or neck.",
+  "domain": "medical_ob_gyn",
+  "id": 415
+ },
+ {
+  "chapter": 25,
+  "front": "Monitoring for any restrained or sedated patient?",
+  "back": "Continuous pulse oximetry, capnography and ECG, with frequent circulation checks.",
+  "domain": "medical_ob_gyn",
+  "id": 416
+ },
+ {
+  "chapter": 25,
+  "front": "Preferred term for the old excited delirium label?",
+  "back": "Hyperactive delirium with severe agitation.",
+  "domain": "medical_ob_gyn",
+  "id": 417
+ },
+ {
+  "chapter": 25,
+  "front": "Ketamine dose for severe agitation?",
+  "back": "4 to 5 mg/kg IM (or 1 to 2 mg/kg IV) per local protocol.",
+  "domain": "medical_ob_gyn",
+  "id": 418
+ },
+ {
+  "chapter": 25,
+  "front": "Warning sign after a prone restraint struggle?",
+  "back": "Sudden quiet or limpness may be positional asphyxia or arrest; check breathing and pulse immediately.",
+  "domain": "medical_ob_gyn",
+  "id": 419
+ },
+ {
+  "chapter": 25,
+  "front": "Hazard of IM olanzapine with IM benzodiazepine?",
+  "back": "Excess sedation and respiratory depression.",
+  "domain": "medical_ob_gyn",
+  "id": 420
+ },
+ {
+  "chapter": 26,
+  "front": "How much blood can a pregnant patient lose before blood pressure falls?",
+  "back": "About 1,000 to 1,500 mL, because blood volume rises 30 to 50 percent, so tachycardia is the early warning.",
+  "domain": "medical_ob_gyn",
+  "id": 421
+ },
+ {
+  "chapter": 26,
+  "front": "What position relieves supine hypotensive syndrome after 20 weeks?",
+  "back": "Left lateral position, or tilt the board 15 to 30 degrees left, or manually displace the uterus left.",
+  "domain": "medical_ob_gyn",
+  "id": 422
+ },
+ {
+  "chapter": 26,
+  "front": "What are the three stages of labor?",
+  "back": "First: contractions to full dilation (10 cm). Second: full dilation to birth. Third: birth to delivery of the placenta.",
+  "domain": "medical_ob_gyn",
+  "id": 423
+ },
+ {
+  "chapter": 26,
+  "front": "Which signs mean deliver on scene?",
+  "back": "Crowning, urge to push or defecate, contractions closer than 2 minutes, and a bulging perineum.",
+  "domain": "medical_ob_gyn",
+  "id": 424
+ },
+ {
+  "chapter": 26,
+  "front": "How is the head controlled during crowning?",
+  "back": "Apply gentle hand pressure with a towel to slow delivery, never pushing the head back, and ask the mother to pant.",
+  "domain": "medical_ob_gyn",
+  "id": 425
+ },
+ {
+  "chapter": 26,
+  "front": "What do you do if a tight nuchal cord cannot be slipped over the head?",
+  "back": "Clamp in two places, cut between the clamps, and unwrap it quickly.",
+  "domain": "medical_ob_gyn",
+  "id": 426
+ },
+ {
+  "chapter": 26,
+  "front": "How are the shoulders delivered?",
+  "back": "Guide the head gently downward for the upper shoulder, then upward for the lower shoulder, without pulling.",
+  "domain": "medical_ob_gyn",
+  "id": 427
+ },
+ {
+  "chapter": 26,
+  "front": "What is the first maneuver for shoulder dystocia?",
+  "back": "McRoberts position (thighs hyperflexed) plus suprapubic pressure; never pull the head or push the fundus.",
+  "domain": "medical_ob_gyn",
+  "id": 428
+ },
+ {
+  "chapter": 26,
+  "front": "How is a prolapsed cord managed?",
+  "back": "Knee-chest or steep Trendelenburg, gloved hand lifting the presenting part off the cord, moist dressing, rapid transport.",
+  "domain": "medical_ob_gyn",
+  "id": 429
+ },
+ {
+  "chapter": 26,
+  "front": "What is the rule for a breech delivery?",
+  "back": "Hands off as the body delivers to the umbilicus, then support; never pull; make an airway for the face if the head is stuck.",
+  "domain": "medical_ob_gyn",
+  "id": 430
+ },
+ {
+  "chapter": 26,
+  "front": "How is postpartum hemorrhage defined?",
+  "back": "Blood loss over 500 mL after vaginal birth or over 1,000 mL after cesarean, or any bleeding causing shock.",
+  "domain": "medical_ob_gyn",
+  "id": 431
+ },
+ {
+  "chapter": 26,
+  "front": "What is the most common cause of postpartum hemorrhage and its treatment?",
+  "back": "Uterine atony; firm fundal massage, oxytocin, tranexamic acid 1 g IV within 3 hours, and shock care.",
+  "domain": "medical_ob_gyn",
+  "id": 432
+ },
+ {
+  "chapter": 26,
+  "front": "What defines preeclampsia?",
+  "back": "New hypertension after 20 weeks (140/90 or higher) with proteinuria or organ involvement; severe is 160/110 or higher.",
+  "domain": "medical_ob_gyn",
+  "id": 433
+ },
+ {
+  "chapter": 26,
+  "front": "What is the dose of magnesium sulfate for eclamptic seizure?",
+  "back": "4 to 6 g IV over 15 to 20 minutes, then 1 to 2 g per hour; IM option is 10 g split between buttocks.",
+  "domain": "medical_ob_gyn",
+  "id": 434
+ },
+ {
+  "chapter": 26,
+  "front": "What reverses magnesium toxicity?",
+  "back": "Calcium gluconate 1 g IV; signs are lost patellar reflexes, respiratory rate under 12, and drowsiness.",
+  "domain": "medical_ob_gyn",
+  "id": 435
+ },
+ {
+  "chapter": 26,
+  "front": "How do abruption and previa differ?",
+  "back": "Abruption: painful dark bleeding with a rigid uterus. Previa: painless bright red bleeding; no vaginal exam.",
+  "domain": "medical_ob_gyn",
+  "id": 436
+ },
+ {
+  "chapter": 27,
+  "front": "What are the three newborn questions at birth?",
+  "back": "Term gestation, good tone, and breathing or crying; if any answer is no, begin initial steps.",
+  "domain": "medical_ob_gyn",
+  "id": 437
+ },
+ {
+  "chapter": 27,
+  "front": "What are the initial steps of newborn resuscitation?",
+  "back": "Warm, dry, stimulate, position the airway, and clear secretions only if obstructed.",
+  "domain": "medical_ob_gyn",
+  "id": 438
+ },
+ {
+  "chapter": 27,
+  "front": "What is the newborn ventilation rate?",
+  "back": "40 to 60 breaths per minute, starting with room air in a term baby.",
+  "domain": "medical_ob_gyn",
+  "id": 439
+ },
+ {
+  "chapter": 27,
+  "front": "When do newborn chest compressions begin?",
+  "back": "When heart rate stays below 60 despite 30 seconds of effective ventilation with chest rise.",
+  "domain": "medical_ob_gyn",
+  "id": 440
+ },
+ {
+  "chapter": 27,
+  "front": "What is the newborn compression to ventilation ratio?",
+  "back": "3 compressions to 1 breath (90 compressions and 30 breaths per minute) with two thumbs on the lower sternum.",
+  "domain": "medical_ob_gyn",
+  "id": 441
+ },
+ {
+  "chapter": 27,
+  "front": "What is the IV epinephrine dose in a newborn?",
+  "back": "0.01 to 0.03 mg/kg, which is 0.1 to 0.3 mL/kg of the 0.1 mg/mL concentration, repeated every 3 to 5 minutes.",
+  "domain": "medical_ob_gyn",
+  "id": 442
+ },
+ {
+  "chapter": 27,
+  "front": "What does MR SOPA stand for?",
+  "back": "Mask adjustment, Reposition, Suction, Open mouth, Pressure increase, Alternative airway.",
+  "domain": "medical_ob_gyn",
+  "id": 443
+ },
+ {
+  "chapter": 27,
+  "front": "What are the three parts of the Pediatric Assessment Triangle?",
+  "back": "Appearance, work of breathing, and circulation to skin.",
+  "domain": "medical_ob_gyn",
+  "id": 444
+ },
+ {
+  "chapter": 27,
+  "front": "How is hypotension defined in a child aged 1 to 10 years?",
+  "back": "Systolic pressure below 70 plus 2 times the age in years.",
+  "domain": "medical_ob_gyn",
+  "id": 445
+ },
+ {
+  "chapter": 27,
+  "front": "How is weight estimated in children 1 to 10 years?",
+  "back": "About 2 times the age in years plus 8, or use a length-based tape.",
+  "domain": "medical_ob_gyn",
+  "id": 446
+ },
+ {
+  "chapter": 27,
+  "front": "What is the croup treatment?",
+  "back": "Calm child, nebulized epinephrine (racemic 0.5 mL of 2.25 percent), and dexamethasone 0.6 mg/kg.",
+  "domain": "medical_ob_gyn",
+  "id": 447
+ },
+ {
+  "chapter": 27,
+  "front": "What is the pediatric epinephrine dose in cardiac arrest?",
+  "back": "0.01 mg/kg IV or IO, which is 0.1 mL/kg of 0.1 mg/mL, every 3 to 5 minutes.",
+  "domain": "medical_ob_gyn",
+  "id": 448
+ },
+ {
+  "chapter": 27,
+  "front": "What are pediatric defibrillation energies?",
+  "back": "2 J/kg for the first shock, then 4 J/kg for subsequent shocks.",
+  "domain": "medical_ob_gyn",
+  "id": 449
+ },
+ {
+  "chapter": 27,
+  "front": "What fluid bolus is used for pediatric shock?",
+  "back": "20 mL/kg isotonic crystalloid, reassessed after each bolus; smaller boluses for cardiogenic shock.",
+  "domain": "medical_ob_gyn",
+  "id": 450
+ },
+ {
+  "chapter": 27,
+  "front": "When is a fever in an infant an emergency?",
+  "back": "Any temperature of 38.0 C (100.4 F) or higher under 28 days, and urgent evaluation up to about 60 to 90 days.",
+  "domain": "medical_ob_gyn",
+  "id": 451
+ },
+ {
+  "chapter": 27,
+  "front": "Which findings suggest child abuse?",
+  "back": "Injury inconsistent with history or development, bruising in a non-mobile infant, patterned injuries, and delay in seeking care.",
+  "domain": "medical_ob_gyn",
+  "id": 452
+ },
+ {
+  "chapter": 28,
+  "front": "Why do older adults present atypically?",
+  "back": "Reduced reserve and blunted responses: heart attack with dyspnea, infection without fever, and bleeding without tachycardia.",
+  "domain": "medical_ob_gyn",
+  "id": 453
+ },
+ {
+  "chapter": 28,
+  "front": "What shock index suggests occult shock in older trauma patients?",
+  "back": "Heart rate divided by systolic pressure above 0.9.",
+  "domain": "medical_ob_gyn",
+  "id": 454
+ },
+ {
+  "chapter": 28,
+  "front": "Why can a beta blocker mislead in bleeding?",
+  "back": "It blunts tachycardia, so a heart rate near 90 may reflect major volume loss.",
+  "domain": "medical_ob_gyn",
+  "id": 455
+ },
+ {
+  "chapter": 28,
+  "front": "What defines polypharmacy?",
+  "back": "Regular use of five or more medications.",
+  "domain": "medical_ob_gyn",
+  "id": 456
+ },
+ {
+  "chapter": 28,
+  "front": "What head injury danger exists in anticoagulated older adults?",
+  "back": "Delayed intracranial bleeding even with a normal exam, so hospital imaging is warranted.",
+  "domain": "medical_ob_gyn",
+  "id": 457
+ },
+ {
+  "chapter": 28,
+  "front": "What is the leading cause of injury death in adults 65 and over?",
+  "back": "Falls.",
+  "domain": "medical_ob_gyn",
+  "id": 458
+ },
+ {
+  "chapter": 28,
+  "front": "How do delirium and dementia differ?",
+  "back": "Delirium is acute, fluctuating, with inattention; dementia is chronic and progressive.",
+  "domain": "medical_ob_gyn",
+  "id": 459
+ },
+ {
+  "chapter": 28,
+  "front": "What is the approach to a patient with dementia?",
+  "back": "Approach from the front, short simple sentences, redirect rather than correct, and avoid restraint.",
+  "domain": "medical_ob_gyn",
+  "id": 460
+ },
+ {
+  "chapter": 28,
+  "front": "Which findings suggest elder abuse?",
+  "back": "Bruises in different stages of healing, vague history, malnutrition, controlling caregiver, and delay in care.",
+  "domain": "medical_ob_gyn",
+  "id": 461
+ },
+ {
+  "chapter": 28,
+  "front": "What is a POLST?",
+  "back": "A portable medical order for seriously ill patients stating CPR and treatment preferences, followed by EMS in most states.",
+  "domain": "medical_ob_gyn",
+  "id": 462
+ },
+ {
+  "chapter": 28,
+  "front": "What do you do if a DNR is unclear or the family disputes it?",
+  "back": "Begin resuscitation and contact medical direction.",
+  "domain": "medical_ob_gyn",
+  "id": 463
+ },
+ {
+  "chapter": 28,
+  "front": "How is a bariatric patient positioned for intubation?",
+  "back": "Ramped, with ears level with the sternum, plus apneic oxygenation by nasal cannula.",
+  "domain": "medical_ob_gyn",
+  "id": 464
+ },
+ {
+  "chapter": 28,
+  "front": "How is succinylcholine dosed in a bariatric patient?",
+  "back": "On total body weight.",
+  "domain": "medical_ob_gyn",
+  "id": 465
+ },
+ {
+  "chapter": 28,
+  "front": "What are key precautions for a dialysis fistula arm?",
+  "back": "No blood pressure, IV, or tourniquet; control bleeding with direct pressure.",
+  "domain": "medical_ob_gyn",
+  "id": 466
+ },
+ {
+  "chapter": 28,
+  "front": "How is perfusion assessed in a patient with an LVAD?",
+  "back": "Skin, mental status, and Doppler mean arterial pressure (about 60 to 80 mmHg), since a pulse may be absent.",
+  "domain": "medical_ob_gyn",
+  "id": 467
+ },
+ {
+  "chapter": 28,
+  "front": "What is a POLST form and how is it different from an advance directive?",
+  "back": "POLST is a medical order for seriously ill patients that crews can follow in an emergency. An advance directive states wishes and may name a proxy. Form names and rules vary by state.",
+  "domain": "medical_ob_gyn",
+  "id": 468
+ },
+ {
+  "chapter": 29,
+  "front": "How do heat exhaustion and heat stroke differ?",
+  "back": "Heat stroke is a core temperature of 40 C (104 F) or more with central nervous system dysfunction; exhaustion has normal mentation.",
+  "domain": "medical_ob_gyn",
+  "id": 469
+ },
+ {
+  "chapter": 29,
+  "front": "What is the treatment priority in exertional heat stroke?",
+  "back": "Rapid cold water immersion to below 39 C within 30 minutes; cool first, transport second.",
+  "domain": "medical_ob_gyn",
+  "id": 470
+ },
+ {
+  "chapter": 29,
+  "front": "Should antipyretics be given in heat stroke?",
+  "back": "No; acetaminophen and aspirin do not work because the cause is heat overload.",
+  "domain": "medical_ob_gyn",
+  "id": 471
+ },
+ {
+  "chapter": 29,
+  "front": "What are the temperature stages of hypothermia?",
+  "back": "Mild 32 to 35 C, moderate 28 to 32 C, severe below 28 C.",
+  "domain": "medical_ob_gyn",
+  "id": 472
+ },
+ {
+  "chapter": 29,
+  "front": "How should a hypothermic patient be handled?",
+  "back": "Gently and horizontal, remove wet clothing, insulate, and avoid rubbing the limbs.",
+  "domain": "medical_ob_gyn",
+  "id": 473
+ },
+ {
+  "chapter": 29,
+  "front": "How long is the pulse check in suspected hypothermic arrest?",
+  "back": "Up to 60 seconds, since pulse and breathing may be very slow.",
+  "domain": "medical_ob_gyn",
+  "id": 474
+ },
+ {
+  "chapter": 29,
+  "front": "How is VF handled below 30 C?",
+  "back": "One shock per most wilderness and local protocols, continue CPR, and delay further shocks and drugs until rewarmed; AHA allows standard algorithm care.",
+  "domain": "medical_ob_gyn",
+  "id": 475
+ },
+ {
+  "chapter": 29,
+  "front": "What is the rewarming of frostbite?",
+  "back": "Water at 37 to 39 C for 15 to 30 minutes only if refreezing cannot occur; never rub.",
+  "domain": "medical_ob_gyn",
+  "id": 476
+ },
+ {
+  "chapter": 29,
+  "front": "What is the focus of drowning resuscitation?",
+  "back": "Ventilation first, with rescue breaths plus compressions, because arrest is hypoxic.",
+  "domain": "medical_ob_gyn",
+  "id": 477
+ },
+ {
+  "chapter": 29,
+  "front": "Are abdominal thrusts used in drowning?",
+  "back": "No, unless a foreign body obstruction is present.",
+  "domain": "medical_ob_gyn",
+  "id": 478
+ },
+ {
+  "chapter": 29,
+  "front": "What is the pressure change with depth?",
+  "back": "One additional atmosphere for every 33 feet (10 meters) of seawater.",
+  "domain": "medical_ob_gyn",
+  "id": 479
+ },
+ {
+  "chapter": 29,
+  "front": "How is arterial gas embolism treated?",
+  "back": "100 percent oxygen, flat position, fluids, and transport for recompression.",
+  "domain": "medical_ob_gyn",
+  "id": 480
+ },
+ {
+  "chapter": 29,
+  "front": "What altitude is acute mountain sickness expected above?",
+  "back": "About 2,500 meters (8,000 feet).",
+  "domain": "medical_ob_gyn",
+  "id": 481
+ },
+ {
+  "chapter": 29,
+  "front": "What is the definitive treatment of altitude illness?",
+  "back": "Descent, with oxygen, dexamethasone for cerebral edema, and nifedipine for pulmonary edema.",
+  "domain": "medical_ob_gyn",
+  "id": 482
+ },
+ {
+  "chapter": 29,
+  "front": "What is reverse triage in lightning strikes?",
+  "back": "Treat apparent dead patients in arrest first, since they can recover with prompt CPR and ventilation.",
+  "domain": "medical_ob_gyn",
+  "id": 483
+ },
+ {
+  "chapter": 29,
+  "front": "What must be avoided in pit viper bites?",
+  "back": "Tourniquets, cutting, suction, and ice; immobilize at heart level and give antivenom.",
+  "domain": "medical_ob_gyn",
+  "id": 484
+ },
+ {
+  "chapter": 30,
+  "front": "What is the door-to-ECG goal for chest pain?",
+  "back": "A 12-lead within 10 minutes of patient contact.",
+  "domain": "clinical_judgment",
+  "id": 485
+ },
+ {
+  "chapter": 30,
+  "front": "What is the aspirin dose in acute coronary syndrome?",
+  "back": "324 mg chewed (162 to 325 mg accepted) unless allergy or active bleeding.",
+  "domain": "clinical_judgment",
+  "id": 486
+ },
+ {
+  "chapter": 30,
+  "front": "Why are nitrates avoided in inferior MI with hypotension?",
+  "back": "Right ventricular involvement makes the patient preload dependent; sildenafil within 24 hours also contraindicates them.",
+  "domain": "clinical_judgment",
+  "id": 487
+ },
+ {
+  "chapter": 30,
+  "front": "What is the target systolic pressure in hemorrhagic shock without head injury?",
+  "back": "About 80 to 90 mmHg (permissive hypotension).",
+  "domain": "clinical_judgment",
+  "id": 488
+ },
+ {
+  "chapter": 30,
+  "front": "What is the tranexamic acid trauma dose?",
+  "back": "1 g IV over 10 minutes within 3 hours of injury.",
+  "domain": "clinical_judgment",
+  "id": 489
+ },
+ {
+  "chapter": 30,
+  "front": "Where is needle decompression performed?",
+  "back": "Second intercostal space midclavicular line or fourth to fifth space anterior axillary line, with a 14 gauge catheter.",
+  "domain": "clinical_judgment",
+  "id": 490
+ },
+ {
+  "chapter": 30,
+  "front": "What does a quiet chest in an asthmatic child mean?",
+  "back": "Impending respiratory failure; assist ventilation.",
+  "domain": "clinical_judgment",
+  "id": 491
+ },
+ {
+  "chapter": 30,
+  "front": "What is the naloxone intranasal dose?",
+  "back": "2 to 4 mg intranasally, repeated every 2 to 3 minutes, after ventilation is under way.",
+  "domain": "clinical_judgment",
+  "id": 492
+ },
+ {
+  "chapter": 30,
+  "front": "What drug treats wide-QRS tricyclic overdose?",
+  "back": "Sodium bicarbonate 1 to 2 mEq/kg IV.",
+  "domain": "clinical_judgment",
+  "id": 493
+ },
+ {
+  "chapter": 30,
+  "front": "What is the first priority in opioid overdose?",
+  "back": "Airway and bag-mask ventilation with oxygen, then naloxone.",
+  "domain": "clinical_judgment",
+  "id": 494
+ },
+ {
+  "chapter": 30,
+  "front": "What should be checked in any agitated patient?",
+  "back": "Glucose, oxygen saturation, temperature, and signs of head injury, infection, or intoxication.",
+  "domain": "clinical_judgment",
+  "id": 495
+ },
+ {
+  "chapter": 30,
+  "front": "Why is prone restraint avoided?",
+  "back": "It risks positional asphyxia and restraint-related death.",
+  "domain": "clinical_judgment",
+  "id": 496
+ },
+ {
+  "chapter": 30,
+  "front": "How many items are on the NREMT paramedic exam?",
+  "back": "110 to 150 items, computer adaptive, with no going back.",
+  "domain": "clinical_judgment",
+  "id": 497
+ },
+ {
+  "chapter": 30,
+  "front": "What percentage of the cardiology area is rhythm strips?",
+  "back": "About 30 percent.",
+  "domain": "clinical_judgment",
+  "id": 498
+ },
+ {
+  "chapter": 30,
+  "front": "What is the drug dose formula?",
+  "back": "Dose desired divided by dose on hand, times volume on hand.",
+  "domain": "clinical_judgment",
+  "id": 499
+ },
+ {
+  "chapter": 30,
+  "front": "What should come first in a verbal handoff report at the hospital?",
+  "back": "Say who you are, then the patient's age, sex and main problem. Follow with vital signs, findings and treatments so the team knows what matters most right away.",
+  "domain": "clinical_judgment",
+  "id": 500
+ }
+]
